@@ -1,0 +1,481 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>内容</title>
+<style>
+
+* { padding:0; margin:0; text-decoration:none; list-style:none; }
+body { background:#ffffff; font-family:'微软雅黑'; font-size:16px; color:#222; overflow-x:hidden; }
+a { color:#222; }
+a:hover { color:#bd1000; }
+
+.head { width:1990px; position:relative; left:50%; margin-left:-995px; }
+.touTiao { background:#d2cece; height:80px; }
+.logo { width:1500px; margin:auto }
+.logo_tu { float:left; margin-left:150px; margin-top:8px }
+.logo_tu span { font-weight:bold; font-size:28px; font-family:'华文新魏'; float:right; margin:20px 30px; }
+.denglu { width:150px; margin-left:1300px; padding:20px; font-size:14px; }
+.huandeng { width:1990px; position:relative; left:50%; margin-left:-995px; overflow-x:hidden;height:855px; }
+.hd_huagui { width:11940px; position:absolute; }
+.hd_huagui li { float:left; height:855px}
+.hd_huagui li img { width:1990px; height:auto; display:block; }
+.menu { background:#ddd; height:41px; }
+.menu_in { width:1330px; margin:auto; }
+.menu_in li { float:left; }
+.menu_in li a { display:block; width:190px; text-align:center; line-height:41px; font-weight:bold; font-size:16px; color:#000; }
+.menu_in li a:hover { background:#000; color:#ddd; }
+.erJi { position:relative; }
+.erJi ul { width:190px; position:absolute; z-index:100; background:rgba(200,200,200,0.6); font-size:16px; display:none; }
+.erJi ul li { border-bottom:1px dashed #000; }
+
+.main { }
+.main_in { width:1340px; margin:auto; position:relative; min-height:810px; }
+.dangQian { text-align:right; margin:50px 100px 0 }
+
+.main_zuo { position:absolute; left:-100px; top:-40px }
+.main_zhong { padding:60px 100px; }
+.nr_zz { border-top:solid 4px #e1dfde; padding:10px }
+.nr_bt { margin-top:30px; text-align:center; font-size:30px }
+.nr_wz { padding:20px; margin-top:40px; font-size:18px; line-height:40px; word-break:break-word; }
+.nr_fx { margin-right:40px; text-align:right }
+.nr_fx li { float:right; margin:0 5px; }
+.nr_fh { border:solid 2px #ffbe20; width:60px; padding:5px; text-align:center; margin:20px auto; border-radius:10px }
+.nr_wz p { margin-bottom:14px; text-indent:2em; }
+.nr_wz img { max-width:100%; height:auto; display:block; margin:18px auto; }
+.main_in, .main_zhong { overflow:visible; }
+
+.footer { width:1990px; height:500px; margin-top:20px; background:url(img/jiaobu.png); position:relative; left:50%; top:72px; transform:translateX(-50%); }
+.footer_top { position:absolute; left:881px; top:60px; }
+.wenzi_shang { height:25px; width:650px; position:absolute; left:700px; top:280px; }
+.banQuan_shang li { float:left; }
+.banQuan_shang li a { width:81px; margin-right:8px; margin-left:23px; height:25px; line-height:25px; text-align:center; font-size:18px; color:#000; }
+.banQuan_shang li a:hover { color:#06C }
+.wenzi_xia { width:900px; height:15px; position:absolute; left:650px; top:320px; }
+.wenzi_xia li { float:left; }
+.wenzi_xia li a { width:81px; margin-right:8px; margin-left:23px; height:15px; line-height:15px; text-align:center; font-size:18px; color:#000; }
+.wenzi_xia li a:hover { color:#06C }
+
+.main_you { position:absolute; right:-100px; bottom:0; pointer-events:none; }
+
+.main { position:relative; }
+
+.zuiXinHuodong { width:1340px; margin:40px auto 0; position:relative; background:url(img/neirong_xia.png) no-repeat top center; height:400px; }
+.zxhd_bt { font-size:28px; font-weight:bold; text-align:center; letter-spacing:4px; padding-top:0; color:#222; }
+.zxhd_bt_line { width:60px; height:3px; background:#ffbe20; margin:8px auto 0; }
+.zxhd_list { position:absolute; top:128px; left:141px; overflow:hidden; }
+.zxhd_list li { float:left; width:328px; height:232px; margin-right:44px; background:#fff; overflow:hidden; }
+.zxhd_list li:last-child { margin-right:0; }
+.zxhd_list li a { display:block; }
+.zxhd_card_text { padding:10px 15px 6px; }
+.zxhd_card_title { color:#222; font-size:14px; font-weight:bold; line-height:22px; }
+.zxhd_card_date { color:#f90; font-size:12px; margin-top:4px; }
+.zxhd_list li img { width:287px; height:135px; display:block; margin:0 auto; }
+</style>
+</head>
+<body>
+
+<div class="head">
+  <div class="touTiao">
+    <div class="logo">
+      <div class="logo_tu">
+        <img src="img/logo1.png"> <span>诗词之旅</span>
+      </div>
+      <div class="denglu">
+        <a href="#">注册</a>　|　 <a href="#">登录</a><br>
+        <a href="#">中文</a>　|　 <a href="#">English</a>
+      </div>
+    </div>
+  </div>
+  
+  <div class="huandeng" id="huandengBox">
+    <ul class="hd_huagui">
+      <li><img src="img/neirong.png" id="hdImg1"></li>
+      <div style="clear:both"></div>
+    </ul>
+  </div>
+  <div class="menu">
+    <ul class="menu_in">
+      <li><a href="index.html">首页</a></li>
+      <li class="erJi">
+        <a href="mulu.html?lm=11&pageNumber=1">诗人简介</a>
+        <ul>
+          <li><a href="mulu.html?lm=111&pageNumber=1">现代诗人</a></li>
+          <li><a href="mulu.html?lm=112&pageNumber=1">古代诗人</a></li>
+        </ul>
+      </li>
+      <li class="erJi">
+        <a href="mulu.html?lm=12&pageNumber=1">现代诗歌</a>
+        <ul>
+          <li><a href="mulu.html?lm=121&pageNumber=1">抒情诗</a></li>
+          <li><a href="mulu.html?lm=122&pageNumber=1">叙事诗</a></li>
+          <li><a href="mulu.html?lm=123&pageNumber=1">散文诗</a></li>
+        </ul>
+      </li>
+      <li class="erJi">
+        <a href="mulu.html?lm=13&pageNumber=1">古代诗词</a>
+        <ul>
+          <li><a href="mulu.html?lm=131&pageNumber=1">唐诗</a></li>
+          <li><a href="mulu.html?lm=132&pageNumber=1">宋词</a></li>
+          <li><a href="mulu.html?lm=133&pageNumber=1">元曲</a></li>
+        </ul>
+      </li>
+      <li class="erJi">
+        <a href="mulu.html?lm=14&pageNumber=1">诗词课堂</a>
+        <ul>
+          <li><a href="mulu.html?lm=141&pageNumber=1">教你写诗</a></li>
+          <li><a href="mulu.html?lm=142&pageNumber=1">格律入门</a></li>
+        </ul>
+      </li>
+      <li class="erJi">
+        <a href="mulu.html?lm=15&pageNumber=1">诗词理论</a>
+        <ul>
+          <li><a href="mulu.html?lm=151&pageNumber=1">诗论</a></li>
+          <li><a href="mulu.html?lm=152&pageNumber=1">词论</a></li>
+        </ul>
+      </li>
+      <li class="erJi">
+        <a href="mulu.html?lm=16&pageNumber=1">诗词活动</a>
+        <ul>
+          <li><a href="mulu.html?lm=161&pageNumber=1">诗词比赛</a></li>
+          <li><a href="mulu.html?lm=162&pageNumber=1">诗词研讨</a></li>
+        </ul>
+      </li>
+      <div style="clear:both"></div>
+    </ul>
+  </div>
+</div>
+
+<div class="main">
+  <div class="main_in">
+    <div class="dangQian" id="dangQian">当前位置：</div>
+    <div class="main_zuo">
+     
+      <img src="img/zuohua1.png">
+    </div>
+    
+    <div class="main_you">
+      <img src="img/youhua1.png">
+    </div>
+    <div class="main_zhong">
+      <div class="nr_zz" id="nrZz"></div>
+      <div class="nr_bt" id="nrBt"></div>
+      <div class="nr_wz" id="nrWz"></div>
+      <ul class="nr_fx">
+        分享到：
+        
+        <li><a href="#"><img src="img/qq.png"></a></li>
+        <li><a href="#"><img src="img/weibo.png"></a></li>
+        <li><a href="#"><img src="img/weixin.png"></a></li>
+        <div style="clear:both"></div>
+      </ul>
+      <div class="nr_fh">
+        <a href="#" onclick="history.go(-1)">返回</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="zxhd_bt">最新活动</div>
+<div class="zxhd_bt_line"></div>
+<div class="zuiXinHuodong">
+  <ul class="zxhd_list">
+    <li>
+      <a href="neirong.html?id=92">
+        <div class="zxhd_card_text">
+          <div class="zxhd_card_title">中国诗词大会：春天赴一场诗词之约</div>
+          <div class="zxhd_card_date">2021-06-16</div>
+        </div>
+        <img src="img/huodong_1.png">
+      </a>
+    </li>
+    <li>
+      <a href="neirong.html?id=94">
+        <div class="zxhd_card_text">
+          <div class="zxhd_card_title">央视《中国诗词大会》节目研讨会在京召开</div>
+          <div class="zxhd_card_date">2021-06-16</div>
+        </div>
+        <img src="img/huodong_2.png">
+      </a>
+    </li>
+    <li>
+      <a href="neirong.html?id=95">
+        <div class="zxhd_card_text">
+          <div class="zxhd_card_title">新时代与诗词复兴研讨会召开</div>
+          <div class="zxhd_card_date">2021-06-16</div>
+        </div>
+        <img src="img/huodong_3.png">
+      </a>
+    </li>
+  </ul>
+</div>
+
+<div class="footer">
+  <div class="footer_top"><img src="img/logo.png"></div>
+  <div class="wenzi_shang">
+    <ul class="banQuan_shang">
+      <li><a href="#">版权声明</a></li>
+      <li><a href="#">收藏本站</a></li>
+      <li><a href="#">加入我们</a></li>
+      <li><a href="#">了解更多</a></li>
+      <li><a href="#">联系我们</a></li>
+      <li><a href="#">在线留言</a></li>
+    </ul>
+  </div>
+  <div class="wenzi_xia">
+    <ul class="banQuan_xia">
+      <li><a href="#">COPYRIGHT © 2021</a></li>
+      <li><a href="#">川ICP备06141127号-1</a></li>
+      <li><a href="#">官方微博：中国诗词之旅</a></li>
+      <li><a href="#">联系电话：400-836-2578</a></li>
+    </ul>
+  </div>
+</div>
+
+<script>
+
+var articles = [
+  {id:1, bigId:11, smallId:112, bigName:"诗人简介", smallName:"古代诗人", title:"李白", author:"杨宗成", date:"2021-06-10",
+   body:"<p> 	李白（701年—762年），字太白，号青莲居士，又号“谪仙人”，唐代伟大的浪漫主义诗人，被后人誉为“诗仙”，与杜甫并称为“李杜”，为了与另两位诗人李商隐与杜牧即“小李杜”区别，杜甫与李白又合称“大李杜”。 </p> <p> 	北京大学教授李志敏评价：“李白之诗呼吸宇宙，出乎道；杜甫之诗德参天地，源于儒，皆至天人合一境界，故能出神入化。 </p> <p style=“text-align:center;“> 	<img src=“/kindeditor/attached/image/20210610/20210610172113241324.jpg“ />  </p> <p> 	《旧唐书》记载李白为山东人；《新唐书》记载，李白为兴圣皇帝李暠九世孙，与李唐诸王同宗。其人爽朗大方，爱饮酒作诗，喜交友。 </p"},
+  {id:2, bigId:11, smallId:112, bigName:"诗人简介", smallName:"古代诗人", title:"杜甫", author:"张潇", date:"2021-06-10",
+   body:"<p>　　杜甫（712年—770年），字子美，自号少陵野老，唐代伟大的现实主义诗人，与李白合称“李杜“，为了与另两位诗人李商隐与杜牧即“小李杜“区别，杜甫与李白又合称“大李杜“，杜甫也常被称为“老杜“。</p><p>　　杜甫在中国古典诗歌中的影响非常深远，被后人称为“诗圣“，他的诗被称为“诗史“。后世称其杜拾遗、杜工部，也称他杜少陵、杜草堂。</p><p>　　杜甫创作了《登高》《春望》《北征》《三吏》《三别》等名作。乾元二年（759年）杜甫弃官入川，虽然躲避了战乱，生活相对安定，但仍然心系苍生，胸怀国事。</p>"},
+  {id:3, bigId:11, smallId:112, bigName:"诗人简介", smallName:"古代诗人", title:"李清照", author:"杨宗成", date:"2021-06-10",
+   body:"<p> 	李清照（1084年3月13日～1155年5月12日）号易安居士，汉族，山东省济南章丘人。宋代（南北宋之交）女词人，婉约词派代表，有“千古第一才女”之称。所作词，前期多写其悠闲生活，后期多悲叹身世，情调感伤。形式上善用白描手法，自辟途径，语言清丽。 </p> <p style=“text-align:center;“> 	<img src=“/kindeditor/attached/image/20210610/20210610172766346634.jpg“ />  </p> <p> 	论词强调协律，崇尚典雅，提出词“别是一家”之说，反对以作诗文之法作词。能诗，留存不多，部分篇章感时咏史，情辞慷慨，与其词风不同。有《易安居士文集》《易安词》，已散佚。后人有《漱玉词》辑本。今有《李清照集校注》。"},
+  {id:4, bigId:11, smallId:112, bigName:"诗人简介", smallName:"古代诗人", title:"白居易", author:"张潇", date:"2021-06-10",
+   body:"<p>　　白居易（772年—846年），字乐天，号香山居士，又号醉吟先生，祖籍太原，出生于河南新郑，唐代伟大的现实主义诗人，唐代三大诗人之一。</p><p>　　白居易与元稹共同倡导新乐府运动，世称“元白“，与刘禹锡并称“刘白“。白居易的诗歌题材广泛，形式多样，语言平易通俗，有“诗魔“和“诗王“之称。</p><p>　　白居易在文学上积极倡导新乐府运动，主张“文章合为时而著，歌诗合为事而作“，写下了不少感叹时世、反映人民疾苦的诗篇，对后世颇有影响。</p>"},
+  {id:5, bigId:11, smallId:111, bigName:"诗人简介", smallName:"现代诗人", title:"席慕蓉", author:"杨宗成", date:"2021-06-10",
+   body:"<p>　　席慕蓉（1943年—），笔名穆伦·席连勃，河南和林格尔（今内蒙古呼和浩特市和林格尔县）人，蒙古族女诗人、散文家、画家。代表作有《一棵开花的树》《无怨的青春》《乡愁》等。</p><p>　　席慕蓉的诗歌多写爱情、乡愁、时间与生命，与三毛、琼瑶等人一道，是1980年代台湾最受欢迎的作家之一。她的文字语意深远，感情细腻，有一种不一样的浪漫情怀。</p>"},
+  {id:6, bigId:11, smallId:111, bigName:"诗人简介", smallName:"现代诗人", title:"艾青", author:"张潇", date:"2021-06-10",
+   body:"<p> 	艾青（1910年3月27日～1996年5月5日），原名蒋正涵，字养源，号海澄。曾用笔名莪加、克阿、林壁等。出生于浙江金华，现当代文学家、诗人、画家。 1928年中学毕业后考入国立杭州西湖艺术院。1933年第一次用笔名发表长诗《大堰河——我的保姆》。 1932年在上海加入中国左翼美术家联盟，从事革命文艺活动。1935年，出版了第一本诗集《大堰河》。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210610/2021061017320315315.jpg“ />  </p> <p> 	1957年被错划为右派。曾赴黑龙江、新疆生活和劳动，创作中断了二十余年。1979年平反后，任中国作家协会副主席、国际笔会中心副会长等职。1985年获法国文学艺术最高勋章。 1996年5月5日凌晨4时15分因病逝世，享年86岁。艾青被认为是中国现代诗的代表诗人之一。主要作品有《大堰河——我的保姆》《艾青诗选》。 </p"},
+  {id:7, bigId:11, smallId:111, bigName:"诗人简介", smallName:"现代诗人", title:"徐志摩", author:"杨宗成", date:"2021-06-10",
+   body:"<p>　　徐志摩（1897年—1931年），近代诗人，浙江嘉兴海宁硖石人。新月派代表诗人，先后就读于上海沪江大学、天津北洋大学和北京大学。</p><p>　　1921年赴英国留学，入剑桥大学当特别生，研究政治经济学。在剑桥两年深受西方教育的熏陶及欧美浪漫主义和唯美派诗人的影响，奠定其浪漫主义诗风。</p><p>　　代表作品有《再别康桥》《翡冷翠的一夜》《沙扬娜拉》等。其诗字句清新，韵律谐和，比喻新奇，想象丰富，意境优美，神思飘逸，富于变化。</p>"},
+  {id:8, bigId:11, smallId:111, bigName:"诗人简介", smallName:"现代诗人", title:"闻一多", author:"张潇", date:"2021-06-10",
+   body:"<p> 	闻一多（1899年11月24日—1946年7月15日），本名闻家骅，字友三，1899年11月24日生于湖北浠水县巴河镇，中国现代诗人、学者、民主战士。 1905年，进入绵葛轩小学读书。1912年，考入北京清华学校乙班。1914年6月，论文《名誉谈》发表。1919年2月，成为《清华学报》编辑。1920年，编成诗集《古瓦集》《真我集》。1923年3月16日，长诗《园内》写定；9月，出版第一本新诗集《红烛》。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210610/20210610173587578757.jpg“ />  </p> <p> 	1924年6月，毕业于科罗拉多大学。1925年1月上旬，参与发起“中华戏剧改进社”；7月，诗《七子之歌》发表；9月，被聘为北京美术专门学校筹备专员。1927年2月，担任武汉国民革命军政治部艺术股长。1928年1月，诗集《死水》出版。1932年8月，任清华大学国文系教授。1936年1月，论文《离骚解诂》发表。 </p"},
+  {id:9, bigId:11, smallId:111, bigName:"诗人简介", smallName:"当代诗人", title:"舒婷", author:"杨宗成", date:"2021-06-10",
+   body:"<p> 	舒婷，1952年出生于福建龙海市石码镇，祖籍福建泉州，原名龚佩瑜，后改名龚舒婷，中国当代女诗人、作家，朦胧诗派的代表人物之一。历任福建省文联、作协副主席；厦门市文联主席；中国作协第四届理事、第五届全委会委员、第六、七、八届主席团委员；全国人大第十二届代表；全国政协第十一届委员；福建省政协第六、七、八届委员、第九届常委。 [1-3] 1969年，在“上山下乡”运动中插队到闽西山区，并在知青生活中开始了诗歌创作。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210610/20210610173873957395.jpg“ />  </p> <p> 	1979年4月，诗歌《致橡树》在《诗刊》在第4期上发表；6月，在《诗刊》第7期上发表诗歌《祖国啊，我亲爱的祖国》与《这也是一切》。1982年2月，出版诗集《双桅船》。 1983年，加入中国作家协会。1986年10月，出版诗集《会唱歌的鸢尾花》。1988年8月，出版散文集《心烟》。1994年11月，出版诗集《舒婷的诗》。1998年5月，出版散文集《露珠里的“诗想”》。2006年8月20日，当选为厦门市文联主席。2013年4月28日，连任厦门市文联主席。2016年12月，当选中国作家协会第九届全国委员会委员。 2019年10月20日，再次连任厦门市文联主席。 </p"},
+  {id:10, bigId:11, smallId:111, bigName:"诗人简介", smallName:"当代诗人", title:"海子", author:"张潇", date:"2021-06-10",
+   body:"<p> 	海子（1964年3月24日—1989年3月26日），原名查海生，出生于安徽省怀宁县高河镇查湾村，当代青年诗人。海子在农村长大，1979年15岁时考入北京大学法律系，1982年大学期间开始诗歌创作，1983年自北大毕业后分配至北京中国政法大学哲学教研室工作，1989年3月26日在山海关附近卧轨自杀，年仅25岁。 海子1983年自北京大学毕业后分配至中国政法大学哲学教研室工作，1984年创作成名作《亚洲铜》和《阿尔的太阳》，第一次使用“海子”作为笔名。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210610/20210610174053285328.jpg“ />  </p> <p> 	从1982年至1989年不到7年的时间里，海子创作了近200万字的作品，出版了《土地》、《海子、骆一禾作品集》、《海子的诗》和《海子诗全编》等等。 在诗人生命里，从1984年的《亚洲铜》到1989年3月14日的最后一首诗《春天，十个海子》，海子创造了近200万字的诗歌、诗剧、小说、论文和札记。比较著名的有《亚洲铜》、《麦地》、《以梦为马》、《黑夜的献诗——献给黑夜的女儿》等。 </p"},
+  {id:11, bigId:11, smallId:111, bigName:"诗人简介", smallName:"当代诗人", title:"北岛", author:"张潇", date:"2021-06-10",
+   body:"<p> 	北岛（1949年8月2日—），原名赵振开，“北岛”是诗人芒克给他取的笔名，也是他影响最为广泛的笔名。浙江湖州人，出生于北京。中国当代诗人、作家，为朦胧诗代表人物之一，是民间诗歌刊物《今天》的创办者。 北岛现任香港中文大学讲座教授，定居香港。著有诗集《陌生的海滩》《北岛诗选》《在天涯》《午夜歌手》，散文集《蓝房子》《午夜之门》《时间的玫瑰》《青灯》和小说《波动》，代表诗作有《回答》《一切》等，作品被译成20余种文字。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210610/20210610174141044104.jpg“ />  </p> <p> 	北岛曾先后获诺贝尔文学奖提名、瑞典笔会文学奖、美国西部笔会中心自由写作奖、洛哥阿格那国际诗歌节诗歌奖、古根海姆奖、马其顿斯特鲁加国际诗歌节最高荣誉金花环奖等，并被选为美国艺术文学院终身荣誉院士。 </p"},
+  {id:12, bigId:11, smallId:111, bigName:"诗人简介", smallName:"当代诗人", title:"顾城", author:"杨宗成", date:"2021-06-10",
+   body:"<p>　　顾城（1956年—1993年），中国当代诗人，生于北京。顾城是朦胧诗派的重要代表诗人，与海子、北岛等人同是中国当代诗坛上重要的诗人。</p><p>　　顾城的诗充满了对童年的怀念，以及对纯洁、美好生活的向往，语言独特，有着特殊的艺术风格。代表作有《一代人》《我是一个任性的孩子》《远和近》等。</p>"},
+  {id:13, bigId:11, smallId:111, bigName:"诗人简介", smallName:"外国诗人", title:"普希金", author:"张潇", date:"2021-06-10",
+   body:"<p> 	亚历山大·谢尔盖耶维奇·普希金（1799年6月6日—1837年2月10日），俄国诗人、作家。 1799年6月6日，出生于莫斯科一个贵族地主家庭。1811年6月，考入皇村学校。1814年7月，诗歌《致诗友》发表在《欧洲通报》上。1817年3月，出版了第一本诗集《亚历山大·普希金诗集》；7月，完成诗歌《自由颂》，造成一定影响。1819年7月，写出诗歌《乡村》。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210610/20210610174447094709.jpg“ />  </p> <p> 	1820年3月，完成第一部长诗《鲁斯兰和柳德米拉》，引起文坛关注。1821年，完成长诗《高加索的俘虏》。1825年，完成短诗《假如生活欺骗了你》。1828年，完成诗体小说《叶甫盖尼·奥涅金》。1830年，参加《文学报》的编辑工作。1833年10月，完成长诗《青铜骑士》；12月30日，被尼古拉一世任命为宫中低级侍从。1836年10月，完成小说《上尉的女儿》。1837年2月10日，因决斗负伤而死。 </p"},
+  {id:14, bigId:11, smallId:111, bigName:"诗人简介", smallName:"外国诗人", title:"泰戈尔", author:"杨宗成", date:"2021-06-10",
+   body:"<p> 	拉宾德拉纳特·泰戈尔（1861年5月7日—1941年8月7日），印度诗人、文学家、社会活动家、哲学家和印度民族主义者。代表作有《吉檀迦利》《飞鸟集》《眼中沙》《四个人》《家庭与世界》《园丁集》《新月集》《最后的诗篇》《戈拉》《文明的危机》等。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210610/20210610174521692169.jpg“ />  </p> <p> 	1861年5月7日，拉宾德拉纳特·泰戈尔出生于印度加尔各答一个富有的贵族家庭，13岁即能创作长诗和颂歌体诗集。1878年赴英国留学，1880年回国专门从事文学活动。1884至1911年担任梵社秘书，20年代创办国际大学。1913年，他以《吉檀迦利》成为第一位获得诺贝尔文学奖的亚洲人。1941年写作控诉英国殖民统治和相信祖国必将获得独立解放的遗言《文明的危机》。 </p"},
+  {id:15, bigId:11, smallId:111, bigName:"诗人简介", smallName:"外国诗人", title:"纪伯伦", author:"张潇", date:"2021-06-10",
+   body:"<p> 	纪伯伦·哈利勒·纪伯伦（1883年1月6日—1931年4月10日）是黎巴嫩裔美国诗人、画家，其主要作品有《泪与笑》《先知》《沙与沫》等。 纪伯伦出生于黎巴嫩北部的小山村贝什里。1895年，随家庭移居美国，在美国接受教育时开始展现美术天赋。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210610/20210610174637323732.jpg“ />  </p> <p> 	1898年，回国后对文学产生兴趣，1903年，开始以每周2美元的报酬在纽约阿拉伯文报纸《侨民报》上陆续发表短篇散文。1906年，相继发布《草原新娘》《叛逆的灵魂》。1908年，再次前往美国。1911年冬，完成《折断的翅膀》。1920年4月，担任阿拉伯旅美作家团体“笔会”会长。1928年，完成《人之子耶稣》。1931年4月10日，纪伯伦逝世，葬于贝什里圣徒谢尔基斯修道院。 </p"},
+  {id:16, bigId:11, smallId:111, bigName:"诗人简介", smallName:"外国诗人", title:"雪莱", author:"张潇", date:"2021-06-10",
+   body:"<p> 	珀西·比希·雪莱（公元1792年8月4日—公元1822年7月8日），英国浪漫主义民主诗人、作家，第一位社会主义诗人、小说家、哲学家、散文随笔和政论作家、改革家、柏拉图主义者和理想主义者，受空想社会主义思想影响颇深。 雪莱生于英格兰萨塞克斯郡霍舍姆附近的沃恩汉，12岁进入伊顿公学；1810年进入牛津大学；1811年3月25日由于散发《无神论的必然》，入学不足一年就被牛津大学开除。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210610/20210610174818961896.jpg“ />  </p> <p> 	1813年11月完成叙事长诗《麦布女王》；1818年至1819年完成了两部重要的长诗《解放了的普罗米修斯》和《倩契》，以及《西风颂》；1822年7月8日逝世。 雪莱是英国文学史上有才华的抒情诗人之一，被誉为“诗人中的诗人”，与乔治·戈登·拜伦并称为英国浪漫主义诗歌的“双子星座”。 </p"},
+  {id:17, bigId:12, smallId:121, bigName:"现代诗歌", smallName:"童话诗", title:"你见过一只会跳舞的小老鼠吗", author:"杨宗成", date:"2021-06-10",
+   body:"<p> 	那年春天、一日晴朗 小老鼠把头伸出洞口 第一眼就看见一大片甜美可爱的油菜花海 那么多那么美的花儿啊、让人多么欢喜 小老鼠有些脸红了 它在想、花儿们是为了我开放的吗？ 把这么美的花田一下子在我眼前铺展 小老鼠有些不好意思 它还是第一次被这么多花儿喜欢 它突然也想为这些花儿姑娘们做些什么 小老鼠有些什么才艺呢？唱歌、还是、跳舞？ </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210610/20210610175010441044.jpg“ />  </p> <p> 	你见过一只小老鼠跳舞吗？ 我就见过 在那个云淡风清、流水轻漾的春日、在那个开满花儿的小山坡 一只小小的老鼠、在长满毛茸茸青草的田埂 跳了一支又活泼又美好的舞蹈 它不停的跳跃啊、旋转啊、小小的心脏充满甜蜜 花儿们轻轻摇晃、大树小草那么温柔 风儿荡漾、阳光明亮 而春天、正是天高水长、岁月静好"},
+  {id:18, bigId:12, smallId:121, bigName:"现代诗歌", smallName:"童话诗", title:"牙齿的故事", author:"张潇", date:"2021-06-10",
+   body:"<p>　　（现代童话诗）</p><p>　　牙不知有多痛——</p><p>　　痛才让人知道牙的事情。</p><p>　　有一颗牙，就有一个故事，</p><p>　　每颗牙都曾咀嚼过不同的岁月。</p><p>　　小孩子的牙，还是乳牙，</p><p>　　像雨后春笋，一颗颗冒出来；</p><p>　　再大一点，就换了恒牙，</p><p>　　开始咀嚼更多的人生滋味。</p>"},
+  {id:19, bigId:12, smallId:121, bigName:"现代诗歌", smallName:"童话诗", title:"一分钟的国王", author:"杨宗成", date:"2021-06-11",
+   body:"<p>　　（现代童话诗）</p><p>　　森林里，有一个国王，</p><p>　　他只做了一分钟的国王。</p><p>　　因为他发现，一分钟足够了：</p><p>　　看一片云彩路过，听一声鸟鸣远去，</p><p>　　感受一阵微风拂面——</p><p>　　这些，才是真正的王国。</p>"},
+  {id:20, bigId:12, smallId:121, bigName:"现代诗歌", smallName:"童话诗", title:"小篱笆", author:"张潇", date:"2021-06-11",
+   body:"<p>　　（现代童话诗）</p><p>　　小篱笆，小篱笆，</p><p>　　围住了一个小小的家。</p><p>　　家里有花，有草，有蝴蝶，</p><p>　　还有小孩子的笑声，</p><p>　　从篱笆缝里飞出去，</p><p>　　飞到很远很远的地方。</p>"},
+  {id:21, bigId:12, smallId:121, bigName:"现代诗歌", smallName:"寓言诗", title:"等你，在雨中", author:"杨宗成", date:"2021-06-11",
+   body:"<p>　　（现代诗）</p><p>　　等你，在雨中，在造虹的雨中，</p><p>　　蝉声沉落，蛙声升起，</p><p>　　一池的红莲如红焰，在雨中。</p><p>　　靠着桥栏，在白灯亮起来时，</p><p>　　靠着桥栏，在白灯亮起来时，</p><p>　　看那朵白花，在雨中。</p>"},
+  {id:22, bigId:12, smallId:121, bigName:"现代诗歌", smallName:"寓言诗", title:"云游", author:"张潇", date:"2021-06-11",
+   body:"<p> 	那天你翩翩的在空际云游， 自在，轻盈，你本不想停留， 在天的那方或地的那角， 你的愉快是无拦阻的逍遥， 你更不经意在卑微的地面， 有一流涧水，虽则你的明艳， 在过路时点染了他的空灵， 使他惊醒，将你的倩影抱紧。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611084651725172.jpg“ />  </p> <p> 	他抱紧的是绵密的忧愁， 因为美不能在风光中静止； 他要，你已飞渡万重的山头， 去更阔大的湖海投射影子！ 他在为你消瘦，那一流涧水， 在无能的盼望，盼望你飞回！ </p"},
+  {id:23, bigId:12, smallId:121, bigName:"现代诗歌", smallName:"寓言诗", title:"断章", author:"杨宗成", date:"2021-06-11",
+   body:"<p style=“text-align:center;“>卞之琳 〔现代〕</p><p style=“text-align:center;“>你站在桥上看风景，</p><p style=“text-align:center;“>看风景的人在楼上看你。</p><p style=“text-align:center;“>明月装饰了你的窗子，</p><p style=“text-align:center;“>你装饰了别人的梦。</p>"},
+  {id:24, bigId:12, smallId:121, bigName:"现代诗歌", smallName:"寓言诗", title:"王娇", author:"张潇", date:"2021-06-11",
+   body:"<p> 	时光真快，已到了梅雨期中：阴沉的毛雨飘拂著梧桐， 一夜裏青苔爬上了阶砌，卧房前整日的垂下帘栊。 稀疏的檐滴仿佛是秋声，忧愁随著春寒来袭老人， 何况妻子在十年前亡去，今日裏正逢著她的忌辰。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611084987868786.jpg“ />  </p> <p> 	十年前正是这样的一天在傍晚，蚯蚓嘶鸣庭院间， 偶尔有凉风来撼窗，他们永别於暗淡的灯前。 他还历历记得那时的妻：一阵红潮上来，忽睁眼皮， 接著喉咙裏发响声，沉寂--颤摇的影子在墙上面移。 三十年的夫妻终得分开，在冷雨凄风裏就此葬埋； 爱随她埋起了，苦却没有，苦随了春寒依旧每年来"},
+  {id:25, bigId:12, smallId:123, bigName:"现代诗歌", smallName:"散文诗", title:"我眼中你的永恒", author:"杨宗成", date:"2021-06-11",
+   body:"<p>　　（现代散文诗）</p><p>　　在我眼中，你的永恒，</p><p>　　不是不老的容颜，</p><p>　　而是那个眼神——</p><p>　　第一次看见我的那个眼神，</p><p>　　里面有整片春天的湖水。</p>"},
+  {id:26, bigId:12, smallId:123, bigName:"现代诗歌", smallName:"散文诗", title:"忧伤的花儿", author:"张潇", date:"2021-06-11",
+   body:"<p>　　（现代散文诗）</p><p>　　忧伤的花儿，在风中低头，</p><p>　　它不是因为风太大，</p><p>　　而是因为它记得，</p><p>　　昨天的那场雨，</p><p>　　把泥土的气息带上来，</p><p>　　让它想起了遥远的地方。</p>"},
+  {id:27, bigId:12, smallId:123, bigName:"现代诗歌", smallName:"散文诗", title:"夜雨如帘", author:"张潇", date:"2021-06-11",
+   body:"<p>　　（现代散文诗）</p><p>　　夜雨如帘，把世界隔在外面，</p><p>　　灯光在雨中晕开，</p><p>　　像一朵朦胧的花，</p><p>　　开在潮湿的夜里。</p><p>　　窗外的世界在淋雨，</p><p>　　窗内的我，听着雨声入梦。</p>"},
+  {id:28, bigId:12, smallId:123, bigName:"现代诗歌", smallName:"散文诗", title:"小城有雾也有风", author:"杨宗成", date:"2021-06-11",
+   body:"<p>　　（现代散文诗）</p><p>　　小城有雾也有风，</p><p>　　雾把远山裹住，</p><p>　　风把花香送来。</p><p>　　小城的人，慢慢走，慢慢说话，</p><p>　　慢慢地，把日子过成了诗。</p>"},
+  {id:29, bigId:12, smallId:121, bigName:"现代诗歌", smallName:"抒情诗", title:"月夜散步", author:"张潇", date:"2021-06-11",
+   body:"<p> 	此刻正象是水底的世界， 一切已沉淀，静寂。 那些远近朦胧的树枝， 如珊瑚丛生海里 蓝空上缓泛过光洁的浮云， 是片片无声的浪花; </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611085740374037.jpg“ />  </p> <p> 	只有一只古代的象牙舟， 在珍珠的海上划 行人看不见彼此的面貌， 只感到浮光掠影， 象鱼儿优游在绿绿的水中， 来去仅闪闪银"},
+  {id:30, bigId:12, smallId:121, bigName:"现代诗歌", smallName:"抒情诗", title:"初醒", author:"杨宗成", date:"2021-06-11",
+   body:"<p>　　（现代抒情诗）</p><p>　　初醒，是一种柔软，</p><p>　　像光线第一次触碰眼帘，</p><p>　　世界还没有完全清晰，</p><p>　　一切都在朦胧中美好着。</p>"},
+  {id:31, bigId:12, smallId:121, bigName:"现代诗歌", smallName:"抒情诗", title:"良宵", author:"杨宗成", date:"2021-06-11",
+   body:"<p>　　（现代抒情诗）</p><p>　　良宵，月明如昼，</p><p>　　虫声四起，花香浮动。</p><p>　　此刻，一切喧嚣沉寂，</p><p>　　只有夜风，轻轻地，</p><p>　　翻动着树叶，</p><p>　　像翻动着一本无字的书。</p>"},
+  {id:32, bigId:12, smallId:121, bigName:"现代诗歌", smallName:"抒情诗", title:"意义空白", author:"张潇", date:"2021-06-11",
+   body:"<p>　　（现代抒情诗）</p><p>　　意义，有时候是空白，</p><p>　　就像一张白纸，</p><p>　　等待着什么，</p><p>　　又什么都不等待。</p><p>　　空白本身，也是一种意义——</p><p>　　是留白的艺术，是静默的语言。</p>"},
+  {id:33, bigId:13, smallId:131, bigName:"古代诗词", smallName:"田园诗歌", title:"游山西村", author:"张潇", date:"2021-06-11",
+   body:"<p align=“center“>陆游 〔宋代〕</p><p style=“text-align:center;“>莫笑农家腊酒浑，丰年留客足鸡豚。</p><p style=“text-align:center;“>山重水复疑无路，柳暗花明又一村。</p><p style=“text-align:center;“>箫鼓追随春社近，衣冠简朴古风存。</p><p style=“text-align:center;“>从今若许闲乘月，拄杖无时夜叩门。</p>"},
+  {id:34, bigId:13, smallId:131, bigName:"古代诗词", smallName:"田园诗歌", title:"过故人庄", author:"杨宗成", date:"2021-06-11",
+   body:"<p align=“center“>孟浩然 〔唐代〕</p><p style=“text-align:center;“>故人具鸡黍，邀我至田家。</p><p style=“text-align:center;“>绿树村边合，青山郭外斜。</p><p style=“text-align:center;“>开轩面场圃，把酒话桑麻。</p><p style=“text-align:center;“>待到重阳日，还来就菊花。</p>"},
+  {id:35, bigId:13, smallId:131, bigName:"古代诗词", smallName:"田园诗歌", title:"山居秋暝", author:"张潇", date:"2021-06-11",
+   body:"<p align=“center“> 	王维 〔唐代〕 </p> <p style=“text-align:center;“> 	空山新雨后，天气晚来秋。 </p> <p style=“text-align:center;“> 	&nbsp;明月松间照，清泉石上流。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611091348694869.jpg“ />  </p> <p style=“text-align:center;“> 	竹喧归浣女，莲动下渔舟。 </p> <p style=“text-align:center;“> 	&nbsp;随意春芳歇，王孙自可留。 </p"},
+  {id:36, bigId:13, smallId:131, bigName:"古代诗词", smallName:"田园诗歌", title:"村行", author:"杨宗成", date:"2021-06-11",
+   body:"<p align=“center“> 	杜牧 〔唐代〕 </p> <p style=“text-align:center;“> 	春半南阳西，柔桑过村坞。 </p> <p style=“text-align:center;“> 	娉娉垂柳风，点点回塘雨。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611091561176117.jpg“ />  </p> <p style=“text-align:center;“> 	蓑唱牧牛儿，篱窥茜裙女。&nbsp; </p> <p style=“text-align:center;“> 	&nbsp;半湿解征衫，主人馈鸡黍。 </p"},
+  {id:37, bigId:13, smallId:131, bigName:"古代诗词", smallName:"田园诗歌", title:"饮酒（其五）", author:"杨宗成", date:"2021-06-11",
+   body:"<p align=“center“> 	陶渊明 〔魏晋〕 </p> <p style=“text-align:center;“> 	结庐在人境，而无车马喧。&nbsp; </p> <p style=“text-align:center;“> 	&nbsp;问君何能尔？心远地自偏。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611091661276127.jpg“ />  </p> <p style=“text-align:center;“> 	采菊东篱下，悠然见南山。&nbsp; </p> <p style=“text-align:center;“> 	&nbsp;山气日夕佳，飞鸟相与还。&nbsp; </p> <p style=“text-align:center;“> 	&nbsp;此中有真意，欲辨已忘言。 </p"},
+  {id:38, bigId:13, smallId:131, bigName:"古代诗词", smallName:"田园诗歌", title:"田园作", author:"张潇", date:"2021-06-11",
+   body:"<p align=“center“>王维 〔唐代〕</p><p style=“text-align:center;“>萋萋春草秋绿，落落长松夏寒。</p><p style=“text-align:center;“>牛羊自归村巷，童稚不识衣冠。</p>"},
+  {id:39, bigId:13, smallId:131, bigName:"古代诗词", smallName:"边塞诗歌", title:"渔家傲·秋思", author:"杨宗成", date:"2021-06-11",
+   body:"<p align=“center“>范仲淹 〔宋代〕</p><p style=“text-align:center;“>塞下秋来风景异，衡阳雁去无留意。</p><p style=“text-align:center;“>四面边声连角起，千嶂里，长烟落日孤城闭。</p><p style=“text-align:center;“>浊酒一杯家万里，燕然未勒归无计。</p><p style=“text-align:center;“>羌管悠悠霜满地，人不寐，将军白发征夫泪。</p>"},
+  {id:40, bigId:13, smallId:131, bigName:"古代诗词", smallName:"边塞诗歌", title:"白雪歌送武判官归京", author:"张潇", date:"2021-06-11",
+   body:"<p align=“center“>岑参 〔唐代〕</p><p style=“text-align:center;“>北风卷地白草折，胡天八月即飞雪。</p><p style=“text-align:center;“>忽如一夜春风来，千树万树梨花开。</p><p style=“text-align:center;“>散入珠帘湿罗幕，狐裘不暖锦衾薄。</p><p style=“text-align:center;“>将军角弓不得控，都护铁衣冷难着。</p>"},
+  {id:41, bigId:13, smallId:131, bigName:"古代诗词", smallName:"边塞诗歌", title:"使至塞上", author:"杨宗成", date:"2021-06-11",
+   body:"<p align=“center“>王维 〔唐代〕</p><p style=“text-align:center;“>单车欲问边，属国过居延。</p><p style=“text-align:center;“>征蓬出汉塞，归雁入胡天。</p><p style=“text-align:center;“>大漠孤烟直，长河落日圆。</p><p style=“text-align:center;“>萧关逢候骑，都护在燕然。</p>"},
+  {id:42, bigId:13, smallId:131, bigName:"古代诗词", smallName:"边塞诗歌", title:"雁门太守行", author:"杨宗成", date:"2021-06-11",
+   body:"<p align=“center“> 	李贺〔唐代〕 </p> <p style=“text-align:center;“> 	黑云压城城欲摧，甲光向日金鳞开。 </p> <p style=“text-align:center;“> 	&nbsp;角声满天秋色里，塞上燕脂凝夜紫。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611092431483148.jpg“ />  </p> <p style=“text-align:center;“> 	半卷红旗临易水，霜重鼓寒声不起。&nbsp; </p> <p style=“text-align:center;“> 	&nbsp;报君黄金台上意，提携玉龙为君死。 </p"},
+  {id:43, bigId:13, smallId:131, bigName:"古代诗词", smallName:"边塞诗歌", title:"出塞二首·其一", author:"张潇", date:"2021-06-11",
+   body:"<p align=“center“> 	王昌龄 〔唐代〕 </p> <p style=“text-align:center;“> 	秦时明月汉时关，万里长征人未还。&nbsp; </p> <p style=“text-align:center;“> 	&nbsp;但使龙城飞将在，不教胡马度阴山。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611092521242124.jpg“ />  </p> <p style=“text-align:center;“> 	骝马新跨白玉鞍，战罢沙场月色寒。 </p> <p style=“text-align:center;“> 	&nbsp;城头铁鼓声犹震，匣里金刀血未干。 </p"},
+  {id:44, bigId:13, smallId:131, bigName:"古代诗词", smallName:"边塞诗歌", title:"塞下曲", author:"杨宗成", date:"2021-06-11",
+   body:"<p align=“center“>卢纶 〔唐代〕</p><p style=“text-align:center;“>月黑雁飞高，单于夜遁逃。</p><p style=“text-align:center;“>欲将轻骑逐，大雪满弓刀。</p>"},
+  {id:45, bigId:13, smallId:131, bigName:"古代诗词", smallName:"抒情诗歌", title:"沁园春·雪", author:"张潇", date:"2021-06-11",
+   body:"<pre style=“text-align:center;“>毛泽东 〔近现代〕 北国风光，千里冰封，万里雪飘。 望长城内外，惟余莽莽；大河上下，顿失滔滔。 山舞银蛇，原驰蜡象，欲与天公试比高。 须晴日，看红装素裹，分外妖娆。 <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611094536633663.jpg“ />  </p> 江山如此多娇，引无数英雄竞折腰。 惜秦皇汉武，略输文采；唐宗宋祖，稍逊风骚。 一代天骄，成吉思汗，只识弯弓射大雕。 俱往矣，数风流人物，还看今朝。 </pre"},
+  {id:46, bigId:13, smallId:131, bigName:"古代诗词", smallName:"抒情诗歌", title:"相思", author:"张潇", date:"2021-06-11",
+   body:"<p align=“center“>王维 〔唐代〕</p><p style=“text-align:center;“>红豆生南国，春来发几枝。</p><p style=“text-align:center;“>愿君多采撷，此物最相思。</p>"},
+  {id:47, bigId:13, smallId:131, bigName:"古代诗词", smallName:"抒情诗歌", title:"赤壁", author:"张潇", date:"2021-06-11",
+   body:"<p align=“center“>杜牧 〔唐代〕</p><p style=“text-align:center;“>折戟沉沙铁未销，自将磨洗认前朝。</p><p style=“text-align:center;“>东风不与周郎便，铜雀春深锁二乔。</p>"},
+  {id:48, bigId:13, smallId:131, bigName:"古代诗词", smallName:"抒情诗歌", title:"春夜洛城闻笛", author:"张潇", date:"2021-06-11",
+   body:"<p align=“center“>李白 〔唐代〕</p><p style=“text-align:center;“>谁家玉笛暗飞声，散入春风满洛城。</p><p style=“text-align:center;“>此夜曲中闻折柳，何人不起故园情。</p>"},
+  {id:49, bigId:13, smallId:131, bigName:"古代诗词", smallName:"抒情诗歌", title:"相见欢·无言独上西楼", author:"张潇", date:"2021-06-11",
+   body:"<p align=“center“>李煜 〔五代〕</p><p style=“text-align:center;“>无言独上西楼，月如钩。</p><p style=“text-align:center;“>寂寞梧桐深院锁清秋。</p><p style=“text-align:center;“>剪不断，理还乱，是离愁。</p><p style=“text-align:center;“>别是一般滋味在心头。</p>"},
+  {id:50, bigId:13, smallId:131, bigName:"古代诗词", smallName:"抒情诗歌", title:"秋词", author:"张潇", date:"2021-06-11",
+   body:"<p align=“center“>刘禹锡 〔唐代〕</p><p style=“text-align:center;“>自古逢秋悲寂寥，我言秋日胜春朝。</p><p style=“text-align:center;“>晴空一鹤排云上，便引诗情到碧霄。</p>"},
+  {id:51, bigId:13, smallId:132, bigName:"古代诗词", smallName:"浪漫诗词", title:"关雎", author:"杨宗成", date:"2021-06-11",
+   body:"<p align=“center“>〔先秦〕佚名</p><p style=“text-align:center;“>关关雎鸠，在河之洲。窈窕淑女，君子好逑。</p><p style=“text-align:center;“>参差荇菜，左右流之。窈窕淑女，寤寐求之。</p><p style=“text-align:center;“>求之不得，寤寐思服。悠哉悠哉，辗转反侧。</p><p style=“text-align:center;“>参差荇菜，左右采之。窈窕淑女，琴瑟友之。</p><p style=“text-align:center;“>参差荇菜，左右芼之。窈窕淑女，钟鼓乐之。</p>"},
+  {id:52, bigId:13, smallId:132, bigName:"古代诗词", smallName:"浪漫诗词", title:"离思·曾经沧海难为水", author:"杨宗成", date:"2021-06-11",
+   body:"<p align=“center“>元稹 〔唐代〕</p><p style=“text-align:center;“>曾经沧海难为水，除却巫山不是云。</p><p style=“text-align:center;“>取次花丛懒回顾，半缘修道半缘君。</p>"},
+  {id:53, bigId:13, smallId:132, bigName:"古代诗词", smallName:"浪漫诗词", title:"少年游·离多最是", author:"杨宗成", date:"2021-06-11",
+   body:"<p align=“center“>晏殊 〔宋代〕</p><p style=“text-align:center;“>离多最是，东西流水，终解两相逢。</p><p style=“text-align:center;“>浅情终似，行云无定，犹到梦魂中。</p>"},
+  {id:54, bigId:13, smallId:132, bigName:"古代诗词", smallName:"浪漫诗词", title:"荷叶杯·记得那年花下", author:"杨宗成", date:"2021-06-11",
+   body:"<p align=“center“>韦庄 〔唐代〕</p><p style=“text-align:center;“>记得那年花下，深夜，初识谢娘时。</p><p style=“text-align:center;“>水堂西面画帘垂，携手暗相期。</p>"},
+  {id:55, bigId:13, smallId:132, bigName:"古代诗词", smallName:"浪漫诗词", title:"牡丹", author:"杨宗成", date:"2021-06-11",
+   body:"<pre style=“text-align:center;“>李商隐 〔唐代〕 锦帏初卷卫夫人，绣被犹堆越鄂君。 垂手乱翻雕玉佩，折腰争舞郁金裙。 <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611103535713571.jpg“ />  </p> 石家蜡烛何曾剪，荀令香炉可待熏。 我是梦中传彩笔，欲书花叶寄朝云。  </pre"},
+  {id:56, bigId:13, smallId:132, bigName:"古代诗词", smallName:"浪漫诗词", title:"琴台", author:"杨宗成", date:"2021-06-11",
+   body:"<pre style=“text-align:center;“>杜甫 〔唐代〕 茂陵多病后，尚爱卓文君。 酒肆人间世，琴台日暮云。 <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611103680318031.jpg“ />  </p> 野花留宝靥，蔓草见罗裙。 归凤求凰意，寥寥不复闻。 </pre"},
+  {id:57, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"诗歌知识", title:"古体诗、近体诗、今体诗", author:"张潇", date:"2021-06-11",
+   body:"<p> 	都是指“格律诗”而言，主要分五绝、七绝、五律、七律、排律等。千万不能将“今体诗”跟现在所说的“新诗”混为一谈。 </p> <p> 	【古体诗】 又称“古诗”“古风”，格律自由，不拘对仗、平仄，押韵较宽，篇幅长短不限，句子有四言、五言、六言、七言体和杂言体。 包括唐以前各种形式的诗歌、楚辞、乐府诗。“歌”“歌行”“引”“曲”“呤”等古诗体裁的诗歌也属古体诗。 </p> <p> 	【近体诗】 又称今体诗或格律诗，是一种讲究平仄、对仗和押韵的汉族诗歌体裁，形成于唐代。句数、字数、平仄、押韵都有严格的限制。分绝句和律诗。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611103840424042.jpeg“ />  </p> <p> 	【绝句】 即“绝诗“。亦称“截句“、“断句“。诗体名。截、断、绝均有短截义，因定格仅为四句，故名。 以五言、七言为主，简称五绝、七绝。也有六言绝句。唐代通行者为近体，平仄和押韵都有一定的要求。 有人说绝诗是截取律诗的一半而成。但在唐代律诗形成以前，已有绝句，虽亦押韵而平仄较自由，如《玉台新咏》中即有《古绝句》，后人即用“古绝句“以别于近体绝句。 <"},
+  {id:58, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"诗歌知识", title:"诗体知识", author:"张潇", date:"2021-06-11",
+   body:"<p>　　诗体，是指诗歌的体裁样式，可按音律分为格律诗和自由诗，也可按语言分为文言诗和白话诗。中国古典诗歌从先秦的赋、比、兴，到汉代乐府，再到唐代近体诗，形式不断丰富发展。</p><p>　　格律诗有严格的形式规定：字数、句数、押韵、平仄都有规范。而自由诗则打破了这些限制，更注重情感的自然流露。现代诗歌兼采古今，形式更为多样。</p>"},
+  {id:59, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"诗歌知识", title:"杂言诗·词·曲·乐府集", author:"张潇", date:"2021-06-11",
+   body:"<p>　　杂言诗：诗歌中各句字数参差不等的诗体，如《长恨歌》《兵车行》等。词：配合音乐歌唱的文学形式，兴于唐代，盛于宋代，调有定格，句有定数，字有定声。曲：元代兴起的诗歌形式，分散曲和杂剧，散曲包括小令和散套。乐府集：是汉代民歌的总称，内容多反映社会现实，语言质朴，有强烈的现实主义精神。</p>"},
+  {id:60, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"诗歌知识", title:"赋得·联句·集句·排律集", author:"张潇", date:"2021-06-11",
+   body:"<p> 	【赋得】 凡摘取古人成句为题之诗，题首多冠以“赋得“二字。南朝梁元帝即已有《赋得兰泽多芳草》一诗。 科举时代之试帖诗，因诗题多取成句，故题前均冠以“赋得“二字。同样也应用于应制之作及诗人集会分题。 后遂将“赋得“实用为一种诗体，即景赋诗者亦往往以“赋得“为题。 </p> <p> 	【联句】 旧时作诗方式之一。两人或多人共作一诗，相联成篇。传始于汉武帝时《柏梁台诗》（疑系后人伪作）。 初无定式，有一人一句一韵、两句一韵乃至两句以上者，依次而下。 后来习用一人出上句，续者须对成一联，再出上句，轮流相继。旧时多用于上层饮宴及朋友间酬应，绝少佳作。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611105155405540.jpeg“ />  </p> <p> 	【集句】 旧时作诗方式之一。截取前人一代、一家或数家的诗句，拼集而成一诗。现存最早的集句，为西晋傅咸的《七经诗》。 </p> <p> 	【排律】 诗体名。律诗的一种。就律诗定格加以铺排延长，故名。 每首至少十句，有多至百韵者。除首、末两联外，上下句都需对仗。也有隔句相对的，称为“扇对“。 </p"},
+  {id:61, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"修辞手法", title:"比喻、比拟、借代的运用", author:"杨宗成", date:"2021-06-11",
+   body:"<p> 	01.比喻 用一种事物或情景来比作另一种事物或情景。可分为明喻、暗喻、借喻。有突出事物特征，把抽象的事物形象化的作用。 如:忽如一夜春风来，千树万树梨花开。 这句诗是比喻胡地的雪有如春天到来后遍地的梨花一样白，诗人用梨花来衬托出胡地的边塞风光。 如:征蓬出汉塞，归雁入胡天。 诗人以“蓬”、“雁”自比，说自己象随风而去的蓬草一样出临“汉塞”，象振翅北飞的“归雁”一样进入“胡天”。 </p> <p> 	02.比拟 把物当作人来描写叫拟人，或把人当作物来描写叫拟物。比拟有促使读者产生联想，使描写的人、物、事表现的更形象、生动的作用。 如:碧玉妆成一树高，万条垂下绿丝绦。 不知细叶谁裁出，二月春风似剪刀。 这首诗一反前人写法，不以杨柳的细柔形象来形容美人身材苗条，而是用拟人的手法，让杨柳化身为美人“碧玉”出现，栩栩如生地刻画出杨柳的婀娜多姿。 如:随风潜入夜，润物细无声。 把“春雨”拟人化，“潜”和“细”表拟人的动作，表示“雨”的轻柔。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611105335433543.png“ />  </p> <p> 	03.借代 借用相关的事物来代替所要表达的事物。借代可用部分代表全体，具体代替抽象，用特征代替人。借代的运用使语言简练、含蓄。 如:知否，知否？应是绿肥红瘦 诗中用“绿”和“红”两种颜色分别代替叶和花，写叶的茂盛和花的凋零。 如:何以解忧，惟有杜康” 诗中以“杜康”代酒。 <"},
+  {id:62, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"修辞手法", title:"夸张、对偶、隐语双关的运用", author:"杨宗成", date:"2021-06-11",
+   body:"<p>　　夸张：用超出实际的描写来表达强烈的感情，如“白发三千丈“。对偶：两句字数相同、结构相对、意义相关或相对的句子，如“窗含西岭千秋雪，门泊东吴万里船“。隐语：隐含双关，表面说一物，实际指另一物。双关：一语双关，兼顾两种意思，如柳永“多情自古伤离别“既写离别之情，又暗示人生感慨。</p>"},
+  {id:63, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"修辞手法", title:"排比、设问、反问的运用", author:"杨宗成", date:"2021-06-11",
+   body:"<p> 	01.排比 把内容紧密关联、结构相同或相似、语气一致的几个句子或短语接连说出来。 如:枯藤老树昏鸦，小桥流水人家，古道西风瘦马 三句由九个名词（定名结构）分别排列为三组,每组都是一个特写镜头。 如:鸡声茅店月，人迹板桥霜。 两句诗可分解为代表十种景物的十个名词：鸡，声，茅，店，月；人，迹，板，桥，霜，写早行情景宛然在目。 </p> <p> 	02.设问 先提出问题，接着自己把看法说出。问题引入，带动全篇，中间设问，承上启下，结尾设问，深化主题，令人回味。 如:问人间谁是英雄？有酾酒临江，横槊曹公。 以设问开篇，点明题旨，领起下面分层次地叙述三国人物的英雄业绩。 如:借问酒家何处有？牧童遥指杏花村。 也是先设问后明指，让人读起来感到亲切自然。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611105623282328.png“ />  </p> <p> 	03.反问 用疑问的形式表达确定的意思。用来加强语气，表达强烈感情。 如:江东子弟今虽在，肯为君王卷土来？ 使用反问句式，语气冷峻，强调了历史之必然。 如:本是同根生,相煎何太急? 抒发了曹植内心的悲愤，这显然是在质问曹丕：我与你本是同胞兄弟。为什么要如此苦苦相逼？ </p"},
+  {id:64, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"修辞手法", title:"用典·互文·列锦·叠词的运用", author:"杨宗成", date:"2021-06-11",
+   body:"<p> 	01.用典 用典能够起到含蓄、洗练、委婉和联想翩翩等作用，在增强了作品意蕴的同时，也给阅读造成了一定的影响。一般有几种情形： ①化用前人语句。 《孟子》中的“狗彘食人食而不知检，途有饿莩而不知发”，为杜甫点化，在《咏怀五百字》中写出：“朱门酒肉臭，路有冻死骨。” ②引用神话故事。 李贺《李凭弹箜篌引》“江娥啼竹素女愁，李凭中国弹箜篌”，形容李凭弹的好。引用神话传说，能增强诗词的艺术表现力，构成奇特的艺术境界。 </p> <p> 	02.互文 即相邻句子中所用的词语互相补充，结合起来表示一个完整的意思，一种特殊的修辞手法，有两种表现形式： ①行文时交替使用同义词 为了词语避免单调重复，在相同或基本相同的词组或句子里，处于相应位置的词可以互释。这样可以从已知词义来推知另一未知词义。 如：“忠不必用兮，贤不必以”，“用”和“以”处相应的位置，由此可推知“以”就是“用”的意思。 ②两物各举一边而省文 用简洁、含蓄的文字表达丰富的内容，把两个事物在上下文中只出现一个而省略另一个，有言简意繁的效果，即“互文见义”。 如“迢迢牵牛星，皎皎河汉女”，其上句省去了“皎皎”，下句省去了“迢迢”，既“迢迢”不仅指牵牛星，亦指河汉女，“皎皎”不仅指河汉女，亦指牵牛星。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611105999429942.png“ />  </p> <p> 	03.列锦 所谓列锦，就是全部用名词或名词性短语，经过选择组合，巧妙地排列在一起，构成生动可感的图像，用以烘托气氛，创造意境，表达情感的一种修辞手法。 如:一去二三里，烟村四五家， 亭台六七座，八九十枝花。 “烟村”、“人家”、“亭台”、“鲜花”既各自独立成景，又共同构成一幅田园风光图，创造出淡雅幽美的意境。 </p> <p> 	04.叠词 叠词作用不外两种：增强语言的韵律感或是起强调作用。 如:寻寻觅觅，冷冷清清，凄凄惨惨戚戚。 有些拟声词就属于叠词，作用使诗文更生动形象，使人有身临其境之感。 如:帘外雨潺潺，春意阑珊，罗衾不耐五更寒。 情真意切、哀婉动人，深刻地表现了词人的亡国之痛和囚徒之悲，生动地刻画了一个亡国之君的艺术形象。 </p"},
+  {id:65, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"艺术形式", title:"情与景的融汇", author:"张潇", date:"2021-06-11",
+   body:"<p> 	任何文学形式都逃不出思想内容和艺术形式这两样，诗词鉴赏也不例外。艺术形式就是指运用怎样的表达方式来体现思想内容。二者相辅相成，不可分割。在数年实际教学过程中，我发现学生对思想内容的把握还比较准确，但对艺术形式却有点手足无措，其实对艺术形式的鉴赏品评也有规律可循。 </p> <p> 	情景交融 故人在谈到诗歌创作时曾说：“作诗不过情、景两端。”可见这是古代诗歌中最普遍的一种形式。作者或因为见到某一景象有所触动，引发某种情感，一般先写景，而后转抒情，情和景之间有很密切的联系。如李清照的《一剪梅》上阕写所做之事，所见之景，下阕以“花自飘零水自流”承上启下，以花落水流之景喻人生、爱情、离别的无可奈何，从而触动作者的所有情思，往后五句转为完全的抒情；或通过景物烘托感情，如白居易《琵琶行》中“东船西舫悄无言，惟见江心秋月白”。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611110253025302.jpg“ />  </p> <p> 	用听觉视觉来描写曲终后的寂静氛围，传达出诗人语琵琶女同病相怜的天涯沦落之情；再或许诗人把自身要抒发的感情寄喻在景物中，表面看全是写景，实际上景中含情，情与景融会一体。如秦观《踏莎行》中“可堪孤馆闭春寒，杜鹃声里斜阳暮”两句，写的是寂寞孤馆，料峭春寒，杜鹃啼血，日暮斜阳。这些景致中无不透着强烈的落寞和凄婉，在这重重凄厉中，诗人贬官失意所不堪忍受的无奈虽不着一字，却通过此情此景，让人读来倍觉心酸。 </p"},
+  {id:66, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"艺术形式", title:"借古讽今", author:"张潇", date:"2021-06-11",
+   body:"<p>　　借古讽今是中国古典诗歌的重要艺术手法之一。诗人通过对历史事件、人物或故事的描绘，含蓄地批评现实社会的弊端，或抒发自己的感慨。</p><p>　　如杜牧《赤壁》借赤壁之战感慨历史的偶然性，刘禹锡《乌衣巷》借南朝旧事讽刺豪门贵族的兴衰，都是借古讽今的典范之作。这种手法含蓄蕴藉，耐人寻味。</p>"},
+  {id:67, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"艺术形式", title:"色彩的表现力", author:"张潇", date:"2021-06-11",
+   body:"<p> 	色彩描绘 一切表现艺术表现形式中，分析鉴赏诗歌的写作技巧，要把握作者描写景物时对色彩的运用。色彩的渲染可以传达出愉快的情感，也可以反衬出思归的感伤。如骆宾王《咏鹅》后两句中“白”的毛、“绿”的水、“红”的掌、“清（青）”的波，组成了一幅色彩鲜明的白鹅戏水图，自然清新，栩栩如生。 </p> <p> 	而杜甫的另一首《绝句》“江碧鸟逾白，山青花欲燃。今春看又过，何年是归年？”就是浓墨重彩渲染了一派怡人风光，山青翠，花红艳，碧波绿，景象清新，赏心悦目，却是为反衬下文漂泊的伤感。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611110630643064.jpg“ />  </p> <p> 	此外诗歌中还经常运用联想和想象、衬托、色彩和声音、叠字巧用、虚实相生、修辞等多种艺术技巧，无法意义探讨，有待于大家经过反复实践后加以把握，希望大家能够融会贯通，灵活运用上面这些理论。不然，生搬硬套，机械模仿，势必弄巧成拙。 </"},
+  {id:68, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"艺术形式", title:"诗歌的意象与情感", author:"张潇", date:"2021-06-11",
+   body:"<p>　　意象是中国古典诗歌的核心概念，指融入诗人主观情感的客观物象。意象的选择往往体现诗人的情感取向和美学追求。</p><p>　　常见意象如：月（思乡、团圆）、柳（离别）、梅（坚强、高洁）、菊（隐逸、长寿）、松（坚贞）、鸿雁（传书、思乡）等。理解这些意象，有助于深入理解诗歌的情感内涵。</p>"},
+  {id:69, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"教你写诗", title:"一平仄：从成语开始", author:"杨宗成", date:"2021-06-11",
+   body:"<p> 	什么是平仄？我们都学过汉语拼音，这个貌似小学一年级就学的。汉语拼音有四声：第一声阴平、第二声阳平、第三声上声、第四声去声。那么，粗略地说，“平”就是第一声（阴平）和第二声（阳平），“仄”就是第三声（上声）和第四声（去声）。也就是说，将四声简化为平仄两声。为什么说这只是个粗略地划分呢，后面我们会说到，实际上诗词里每个字的平仄，不是按现代汉语的阴阳上去四声来划分平仄的，而是按一种特殊的韵书叫平水韵的来划分四声，划分的方法与现代汉语有一些区别。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/2021061111110930930.png“ />  </p> <p> 	一、说明汉语存在一种平仄交替的声律。因为如果不存在这种声律，纯粹按概率的话，这种“二四分明”的现象不可能有这么高的比例。 </p> <p> 	二、说明有这种平仄交替规律的成语更容易被人记忆。因为如果纯粹按概率的话，学生报出的成语，符合“二四分明”的应该与成语词典里的一致，就是70%到80%，而现在达到了90%以上。说明有这种规律的成语更抑扬顿挫、琅琅上口，容易让大家脱口而出。 </p"},
+  {id:70, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"教你写诗", title:"二格律诗的格律", author:"杨宗成", date:"2021-06-11",
+   body:"<p> 	既然四个字有平仄交替、“二四分明”的规律，那么六个字呢？八个字呢？我们自然会想到，这种规律是不是可以延伸呢？事实上确实是可以延伸的。我们知道，常见的格律诗有两种，一种是五字一句的，四句的叫五绝（五言绝句的简称），八句的叫五律（五言律诗的简称）；一种是七字一句的，四句的叫七绝（七言绝句的简称），八句的叫七律（七言律诗的简称）。那么，有没有六字一句的，或八字的一句的，或更多字一句的格律诗呢？理论上是可以有的，但极少见。六字一句的前人作品有少量，八字一句的则几乎没有，或者只见于某些游戏诗中。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611111328952895.jpg“ />  </p> <p> 	如第一句第二字为仄声字“豆”，那么第二句第二字就相反了，是平声字“来”。我们在这里提出一个“联”的概念，所谓“联”，就是诗的每两句构成一联。比如这首诗，就是由两联组成，第一、二句构成一联，第三、四句又构成一联；每一“联”的头一句叫出句，后一句叫对句。这里的“联”与对联有相同也有不同。不同的是，不一定非得对仗，相同的是，偶数位置上的字，平仄必须相反。比如第一句豆（仄）南（平），第二句来（平）几（仄）。这种一联中两句的偶数位置平仄相反的关系，有一个专有名词来形容，叫“相对”，也就是说，一联中出句和对句必须是“相对”的。我们再来看两联之间的关系。比如这首诗的第一联和第二联，大家看出什么道道来没有？嗯，有一个规律，就是第二联的平仄与第一联相反。"},
+  {id:71, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"教你写诗", title:"三说用韵", author:"杨宗成", date:"2021-06-11",
+   body:"<p>　　用韵是格律诗的基本要求之一。韵是诗句末尾的韵母，用韵即在诗句的特定位置用同韵的字，使诗歌读来和谐悦耳。</p><p>　　古体诗用韵较宽，可以通押，可以换韵；近体诗用韵则有严格要求，一般要求一韵到底，且只押平声韵。传统诗歌按《平水韵》押韵，现代诗歌则多按普通话押韵。</p>"},
+  {id:72, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"教你写诗", title:"四说填词", author:"杨宗成", date:"2021-06-11",
+   body:"<p> 	词，初名曲、曲子、曲子词。还被称作诗余、长短句。作词就是按照曲谱填上歌词。曲谱叫做“词调”或“词牌”，但词牌的乐谱基本上已经失传，宋代以后的文人们填词，只不过借助于词牌的形式罢了。 </p> <p> 	前人按各词调的字数多少分别称之为“小令”、“中调”或“长调”。大部分词调分成两段，甚至三段、四段，分别称为“双调”“三叠”“四叠”。每段叫“片”或“阕”。“片”即“遍”，指乐曲奏过一遍；“阕”原是乐终的意思。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611111674377437.jpg“ />  </p> <p> 	其实填词难于赋诗，词的平仄要求比格律诗更严，有的词牌，每一个字的平仄都有定式，不得乱填。很少有人能记住各种词牌的格律，只能按照词牌的平仄、字句格式填写。词的句式，以四言、五言、七言较为常见，其平仄也有规律可循，五言、七言的平仄，一如近体五言、七言的平仄格式；四言多见“平平仄仄”、“仄仄平平”二种格式。词韵则比格律诗宽泛得多，如平水韵中的十四寒、十五删、一先，可通押。《白香词谱》、《词林正韵》等资料可供参考。 </p"},
+  {id:73, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌批评", title:"诗歌批评的主体、态度和能力", author:"张潇", date:"2021-06-11",
+   body:"<p>　　在当今时代，诗歌批评面临新的挑战。批评主体需要具备扎实的文学素养和理论基础，同时要有开放的视野和批评勇气。</p><p>　　好的诗歌批评既要能够深入文本，分析诗歌的语言艺术和情感内涵，又要能够联系时代背景，把握诗歌的社会意义。批评态度要客观公正，既不盲目崇拜，也不随意贬损，要以艺术标准为尺度。</p>"},
+  {id:74, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌批评", title:"网络时代的繁荣与失序", author:"张潇", date:"2021-06-11",
+   body:"<p> 	谈论当前的诗歌批评，恐怕还是要从1990年代谈起，因为现在诗歌界的基本格局是由90年代诗歌所奠定的，至少是在20世纪90年代已经初现端倪。20世纪90年代的诗歌大致是比较平静、波澜不惊的，即所谓“个人化写作”时期。这种“个人化”当然也是在潜滋暗长着不同的诗学态度、立场与风格取向，它跟20世纪80年代相比是更内在、丰富、多元的。这其中当然也会有矛盾、分歧，并在1999年的“盘峰论争”中爆发了出来，形成了后来被称为“知识分子写作”与“民间立场”的两大“阵营”。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611111932943294.png“ />  </p> <p> 	这两个群体之间确实代表了诗歌界两种不同的写作路向，其中既有诗歌观念、诗学立场的不同，也有人事交际、“利益分配”等因素的影响。“盘峰诗会”具有一定的象征意味，它是对于此前诗歌格局的打破，是一次分裂、终结，更是一次开始。尤其是遭逢了一个前所未有的网络时代，新世纪诗歌的确出现了诸多新的特质，进入了一个“王纲解纽”“天下大乱”的新的历史阶段。 </p> <p> 	如果要讨论影响新世纪诗歌最为重要的因素，我认为应该是：网络。网络作为新生事物在21世纪之初进入“寻常百姓家”，极大程度地改变了人们的生活方式、交往方式甚至思维方式，网络对于诗歌的改变也是全方位的，使得诗歌从创作、发表、评价、反馈等的整个生态链条都产生了极大的变化，极大解放了诗歌的“生产力”，带来了新的可能性和广阔的发展空间。 </p"},
+  {id:75, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌批评", title:"诗人批评与学者批评", author:"杨宗成", date:"2021-06-11",
+   body:"<p> 	从近年来诗歌批评的主体身份来看，可以分为诗人批评和学者批评两类。诗人同时进行诗歌批评当然有其不可替代之处，他们有创作经验，深知创作的甘苦，对于诗歌的理解与阐释可能都会有独到的地方，但是诗人批评也可能存在一些问题。这其中一个特别的现象就是诗人自己来写诗歌史、诗歌评论著作，比如钟鸣的《旁观者》、柏桦的《左边——毛泽东时代的抒情诗人》、杨黎的《灿烂——第三代人的写作和生活》等。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611112794119411.png“ />  </p> <p> 	其中包含了作品、评论、日记、书信、照片、访谈等，篇幅很长，有的达到上百万字。这样的作品反映了诗人的文学史情结和焦虑，所谓“强行入史”，强行进入诗歌史，也包含了对于学者、研究者的不信任，故而他们要自己动手、自己书写自己的历史，在时间的修辞中凸显自己的位置和重要性。这样的作品保留了丰富的、毛茸茸的细节和原生态的一些东西，是一种见证式、细节式、做加法的文学史，有其独到之处。较普遍的。 </p> <p> 	另外一种是学者的批评。学者的批评按道理应该比较中立，更为客观和理性，但是现实情况也不尽如此。中国是一个人情社会，中国的文学批评很难完全摆脱人情因素的影响，对于诗歌批评尤甚。由于诗歌界分化为一个个的小圈子，诗人与诗评家之间往往有着较为密切的关系甚至本身就是双重身份，如此难免影响到诗歌批评工作的独立性。甚至不客气地说，现实中一些学者、诗评家的批评已经成为了一种寄生性的写作，成为了评论对象的无原则的鼓吹者和利益代言人。 </p"},
+  {id:76, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌批评", title:"对话性及自我反思能力的缺失", author:"张潇", date:"2021-06-11",
+   body:"<p> 	而今的诗歌批评充斥着各种各样的声音，甚至其中也不缺乏火药味和争吵，但却缺少对话。诗歌批评似乎已经成为了一种原子式的存在，只是在小圈子的内部展开，不同圈子之间要么没有关系、不产生摩擦，要么就是人身攻击、破口大骂，真正心平气和、互相尊重、在诗歌内部讨论诗学问题的对话极少。对话性的缺失使得当今的诗歌批评事实上成为了一个又一个的“孤岛”，失去了公共性和介入时代现实的能力，这也是造成其失去读者、影响力日益衰微的原因之一。 </p> <p> 	当前的诗歌批评大致有两种形态。一种是网络上的、即时性的，以评点式、印象式为主，特别是在口语派、民间派的诗歌圈子中比较流行，它的长处是比较直接、活泼、接地气，但是也很容易表面化、情绪化，比较单一和贫乏，不够深入，不够稳定和系统。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/2021061111280202202.png“ />  </p> <p> 	另外一种是学院派的诗歌批评，学院派更重专业性、学理性、知识性，但也容易被学院的评价体系和自身的精英趣味所束缚，容易成为狭隘的知识生产、学院八股，从而失去对于诗歌现场的敏感性，不够开阔和有力。总的来说当代诗歌批评内部还是欠缺一种自我反思、自我审视的能力，这实际上也是自我学习的能力，通过自我学习达到自我修正、自我提高。如果有这样一种氛围的话，当代诗歌批评的水准当可有所提高，关于当代诗歌的分歧也会少一些，可能达成的共识也会多一些，这对于诗人群体的公共形象和当代诗的影响力来说也是多有裨益的。 </"},
+  {id:77, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌与传统", title:"中国诗歌传统从未间断", author:"杨宗成", date:"2021-06-11",
+   body:"<p>　　中国诗歌有着悠久的历史传统，从《诗经》《楚辞》到汉乐府，从唐诗宋词到元曲，再到现代诗歌，这一传统从未真正中断。</p><p>　　在每个时代，诗人们既继承前人的精华，又在此基础上有所创新，使诗歌传统得以延续和发展。中国诗歌传统中的意象体系、抒情方式、审美理想，至今仍对当代诗人产生着深刻影响。</p>"},
+  {id:78, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌与传统", title:"在先锋与传统的碰撞中——漫谈于坚的诗歌", author:"杨宗成", date:"2021-06-11",
+   body:"<p> 	新世纪以来，于坚往往给人这样一种假象：于坚这个当年的先锋诗人回归传统，趋于保守。表面上看，于坚确实不再“先锋”，甚至站在了“先锋”的对立的一面。于坚在《新诗应当正视它的成熟，不能总是一场青春期的胡闹》提出“如何说”是无限的，而“说什么”是有限的。他不会与诸神绝交，而要为天地立心。 </p> <p> 	于坚的骨子里存在着很强的颠覆性和叛逆性，他说过这样一句话：“如果我的感觉和道德是冲突的，我宁可冒犯道德。”[ 于坚：《还乡的可能性》，北京：商务印书馆，2013年2月第1版，161页。]但是他并没有舍弃传统，因为他知道若是没有传统，和传统隔绝的话，他将只是一颗长在墙头上的无根芦苇，或者只是一个摆在阳台上的盆景，而无法成长成参天耸立的合抱之木。于坚有效的吸收了传统的文化因子，他的诗歌创作成就也越来越显著。正如我们在于坚身上所看到的，他在与中国诗歌传统结合上取得了引人瞩目的探索成绩，给了那些在某些向度上一味先锋的诗人很好的启示：只有与传统取得某种微妙的平衡，诗歌才能获得读者，才能获得生命力。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611113367396739.jpg“ />  </p> <p> 	任何地域任何民族的诗人和作家，若是没有传承自身的文化传统，都难免有一种写作上的无根的轻浮。真正的“先锋”诗人和“先锋性”写作和古典诗人以及古典诗歌写作是一脉相承的，甚至可以说，“先锋”产生于传统，“先锋”是衍生在传统里的新芽儿。他赞同“天地国亲师”，仰慕孔子、屈原、颜真卿、李白、杜甫、辛弃疾、陆游、陈与义，开始更多地谈论中国传统文化在当代中国的重要意义。从他在《南方周末》上的《固执于见》专栏来看，他的思想甚至是“倒退”的，在前年出版的《印度记》和今年出版的《昆明记》中更能看出他的“保守”，以及他对于中国现代化进程中所产生的一些问题的忧虑。 </p"},
+  {id:79, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌与传统", title:"诗歌如何传承传统文化", author:"杨宗成", date:"2021-06-11",
+   body:"<p> 	“节分端午自谁言，万古传闻为屈原”。流云清风穿过海南岛农历五月的天空，而天籁《离骚》却激荡着中国历史的长河。 </p> <p> 	屈原给了端午节更深层次的意义，于是在诗人眼中端午节就有了不同的含义。但在写下壮美爱国诗篇《南海，我的祖宗海》而享誉中华诗坛的海南著名诗人乐冰眼里，端午的主要含义就是因为屈原可以放大到天地之间的两个字：爱国。 </p> <p> 	2300多年前，楚国大地上孕育了我国历史上第一位伟大的爱国诗人——屈原，他以其博大的忧国忧民情怀，赢得了整个华夏民族的尊重和爱戴，他将自己毕生对理想的追求，对祖国和人民的热爱，对邪恶势力的反抗，都化为作品的生命与灵魂。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611113563816381.jpg“ />  </p> <p> 	“今天我们以端午节的名义、以诗歌的名义在这里聚会，有着特殊的意义!”在6月8日于万宁日月湾森林客栈举行的“我们的节日——诗意端午”文化沙龙上，乐冰在专题发言中说，中华诗歌，源远流长，博大精深。在灿若星辰的历史进程中产生了许多伟大的诗人，屈原就是其中一位光照千秋的伟大诗人，“作为诗人，我们为屈原自豪和骄傲，我们有责任、有义务、有信心继承和发扬屈原伟大的爱国主义精神。” </p> <p> 	爱国，是每一个人应有的情怀，作为诗人，更应当拿起手中的笔，鼓舞身边的每一个人爱国。 </p"},
+  {id:80, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌与传统", title:"藏族汉语诗歌的韵律传统与变革", author:"杨宗成", date:"2021-06-11",
+   body:"<p> 	藏族文学源远流长，历史悠久，文学遗产非常丰富。藏族民间文学门类众多，在神话、传说、故事、民间歌谣、史诗、谚语、民间说唱和民间戏剧等方面均有传世的作品。诗歌这一韵文体式尤其发达。在藏族的古典诗坛上，有米拉日巴的“道歌体”诗歌、阿旺·罗桑嘉措等的“年阿体”诗歌、仓央嘉措的“四六体”情歌、萨迦·贡噶坚赞的《萨迦格言》等格言体短诗……这些作品体裁独特，内容涉及藏族社会生活的方方面面，用典丰富，有深刻的哲理性。诗歌成为藏族文学中具有丰厚传统的一种文学样式，并对藏族诗歌今天的发展面貌产生着重大影响。 </p> <p> 	尽管藏族母语诗歌有着丰富的传统，但文学变革仍旧以其渐进的方式发生着。1980年发表于《西藏文艺》的诗歌《冬之高原》是一首运用传统格律写成的诗歌，借鉴了《诗镜》的诗学理论。然而，在这一首用了传统格律的诗作中，诗人恰白·次旦平措呈现了鲜明的时代内容。普通藏族人的情感、心境在诗歌中流露出来，在内容上与传统诗作存在较大差异，产生了很大反响。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611113783378337.jpg“ />  </p> <p> 	在藏族母语诗歌发展进程中，最重要的变革莫过于自由诗的出现。上世纪80年代初，青海诗人端智加创作了长诗《青春的瀑布》，诗作呼应了当时的思想变革，呼吁年轻一代对旧的生存方式进行反思。同时，诗歌以自由体形式展示了母语诗歌在突破格律束缚上的尝试。自由体形式与呼吁自由开放的内容相结合，使之成为藏语自由诗的先声之一。此后，伍金多吉、多杰才让等诗人都有大量自由诗问世。伴随诗歌创作的发展，自由诗、现代主义诗歌的尝试更加丰富，形成一股创作潮流，出现一批代表性诗人，如居·格桑、江瀑、周拉加、华则、曼拉杰甫、西德尼玛等诗人一直在向诗歌艺术更深层的领域掘进。 </"},
+  {id:81, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌语法", title:"诗歌的语言和语法特点", author:"张潇", date:"2021-06-11",
+   body:"<p>　　诗歌的语言与散文语言有着根本的区别。诗歌语言具有高度的凝练性、音乐性和跳跃性。凝练性表现在以少量的文字传达丰富的内涵；音乐性表现在声调、节奏、韵律的和谐；跳跃性则体现在意象之间的大跨度组合。</p><p>　　在语法上，古典诗歌常常省略主语、宾语等成分，利用汉语的灵活性创造特殊的表达效果。现代诗歌虽然突破了格律的束缚，但仍然保持着语言的精炼与意象的密度。</p>"},
+  {id:82, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌语法", title:"从语法角度鉴赏诗歌语言", author:"张潇", date:"2021-06-11",
+   body:"<p> 	1.名词 一些意象名词，由于意象的独特性或代表性，可以通过它们理解作者的思想或感情，尤其是多个名词连用时，意象的组合会营造一定的意境。如有送别相思之情的诗作，常常会出现柳、酒、月、雁、楼等意象。如赵嘏《寒塘》的“乡心正无限，一雁度南楼”，游子心中蕴积的愁情，因秋而触发，化作无边的乡愁；孤雁从南楼飞过，凄哀的鸣叫，使乡愁更加一层“雁归人未归”的感伤，情景交融，含蓄而耐人寻味。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611114079267926.jpg“ />  </p> <p> 	2.动词 例：李白《访戴天山道士不遇》：“犬吠水声中，桃花带露浓。树深时见鹿，溪午不闻钟。野竹分青霭，飞泉挂碧峰。无人知所去，愁倚两三松。”颈联对仗工整，意境优美。野竹与云气相接，这本是一幅静景，但诗人用了一个“分”字，就有了动的意味，它使人联想到随山冈徐徐移动的云雾，不断从野竹梢头飘过的情景。一线泉水，凌空飞泻，这本是一幅动景，然而诗人用一个“挂”字，就由动化静了，它使人想见到山峰的陡峭和山泉垂直落下的图景。 </p> <p> 	3.形容词 例：王维《观猎》中的“草枯鹰眼疾，雪尽马蹄轻”。这两句话共有四个主谓短语，“枯”“疾”“尽”“轻”都是谓语。“枯”与“尽”是平常的谓语，而“疾”与“轻”是炼字。草枯以后，鹰的眼睛看得更清楚了，诗人不说看得清楚，而说“疾”，“疾”比“清楚”更形象。雪尽以后，马蹄走得更快了，诗人不说快，而说“轻”，“轻”比“快”又更形象。 </p"},
+  {id:83, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌语法", title:"传统诗歌的省略", author:"张潇", date:"2021-06-11",
+   body:"<p> 	一、主语的省略 朝辞白帝彩云间，千里江陵一日还。（李白《早发白帝城》） 剑外忽传收蓟北，初闻涕泪满衣裳。（杜甫《闻官军收河南河北》） 以上两例都省略了主语。这些主语，读者很容易知道。因此，主语 可以省略，传统诗歌中这种现象极为常见，我们可以类推。 </p> <p> 	二、动词省略 1、与文言散文相类似的省略 上吞巴蜀下潇湘，怒似连山静镜光。（杜牧《西江怀古》） 我居北海君南海，寄雁传书谢不能。（黄庭坚《寄黄几复》） 例一的“静镜光”是“静似镜光”的省略，谓语承前省。例二的“君南海”是“君居南海”省略，谓语承前省。省略的动词由上下文可以看出，这种省略和文言散文相同。 2、与文言散文相比，较为少见省略 诸姑今海畔，两弟亦山东。（杜甫《送舍弟颖赴齐》） 看花虽郭内，倚杖即溪边。（杜甫《倚杖》） 例一意即“诸姑今在海畔，两弟亦在山东”。例二意即“看花虽在郭内，倚杖即至溪边”。 显然以上例句都省略了动词，形成“主语+副词（或连词）+宾语”的特殊形式。这种形式在文言散文里是少见的。 古来万事东流水。（李白《梦游天姥吟留别》） 波漂菰米沈云黑。（杜甫《秋兴》） 动词“如”字也往往省略。上面第一例是“古来万事如东流水”的意思。第二例是“波漂菰米如沈云之黑”的意思。 杏坛住僻虽宜病，芸阁官微不救贫。（白居易《春中与卢四，） 上例第二句是“芸阁官微不能救贫”的意思，省略了助动词“能”。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611114341064106.jpg“ />  </p> <p> 	三、虚词省略 介词“于”、“向”、“对”的省略 日出寒山外，江流宿雾中。(桂甫《客亭》） 巴人困军需，痛哭厚土热。（杜甫《喜雨》） 长年殊可念，力尽逆风牵。（陆游《溪行》） 例一是“日出于寒山之外，江流于宿雾之中”的意思。例二是“巴人困于军需”的意思。例三是“长年殊可念，力尽于逆风之牵”的意思。 但对狐与狸，竖毛怒我啼。（杜甫《无家别》） 千金纵买相如赋，脉脉此情谁诉。（辛弃疾《摸鱼儿》） 日日江楼坐翠微。（杜甫《秋兴》） 例一的“竖毛怒我啼”是“竖毛怒向我啼”之省。例二的“脉脉此情谁诉”是“脉脉此情向谁诉”之省。第三例是“日日江楼坐对翠微”之省，“翠微”是指“山”。"},
+  {id:84, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌语法", title:"传统诗歌的句读问题", author:"张潇", date:"2021-06-11",
+   body:"<p> 	文言散文的句读，现在随着标点本的印行已经基本上解决了。传统诗歌虽然也有标点的诗集，但是传统诗歌的句读问题依旧没有完全解决；原因在于传统诗歌有两种句读，一是声律的句读，一是意义的句读。这两种句读往往不一致。 什么是声律的句读呢？诗词有一定的格律，格律上的必然停顿叫做声律的句读。 </p> <p> 	例如五言诗是五个字一句，五个字必然有一个停顿。七言诗也是一样，七个字必然有一个停顿。词的句法虽然长短不齐，可是同一个调子的句数和字数却是一定的。例如《浣溪沙》的句数、字数是一致的，每一首《鹧鸪天》的句数字数也是一致的。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210611/20210611114588038803.jpg“ />  </p> <p> 	也就是说它们格律上的停顿是一致的。这种声律上的必然停顿叫做声律的句读。 什么是意义的句读呢？意义的句读就是语法上的一个句子。它表示一个完整的意义，所以叫做意义的句读。 声律的句读和意义的句读在 传统诗歌中往往是不一致的。 例如：夕阳西下，断肠人在天涯。(马致远《越调·天净沙》) “夕阳西下”是整个句子的状语。在意义上，“断肠人”是主语部分，“在天涯”是谓语部分，中间可以有一个停顿。“断肠人在天涯”在意义上的句读在“人”之后。而在声律上的句读，换句话说，它的音乐上的节拍当为“断肠——人—在——天涯”。 </p"},
+  {id:85, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌鉴赏", title:"怎样鉴赏诗歌", author:"张潇", date:"2021-06-16",
+   body:"<p> 	一、披文入情 《文心雕龙·知音》篇云：“夫缀文者情动而辞发，观文者披文以入情；沿波讨源，虽幽必显。世远莫见其面，觇文辄见其心。”可见诗歌作品是诗歌鉴赏的基础，因此诗歌作品的文本首先应当正确。其中有几点值得注意： </p> <p> 	一是将作者弄错了，这就需要辨伪。如北京大学中文系1957级学生编著的《中国文学发展简史》说：“李清照早期的词，有写得活泼轻快的，如《点绛唇》写打罢秋千，‘见有人来，袜刬金钗溜，和羞走；倚门回首，却把青梅嗅。’写少女形象极生动。”这首词的作者是否为李清照就很成问题，因为它所描写的内容，完全不符合李清照的身份。大户人家的秋千一般都在后花园，女主人打秋千的时间又是“露浓花瘦”的早晨，客人怎么会在早晨进入李清照家的后花园呢？再说李清照是主人，从其《如梦令》(常记溪亭日暮)来看。她少女时代胆子就很大，见到客人怎么会如此紧张呢？还有，既然已经“和羞走”了，为何又要搔首弄姿地“倚门回首，却把青梅嗅”呢？匆忙中她的梅子又从何而来呢？王仲闻的《李清照集校注》已指出此词作者问题多多： </p> <p> 	此首别作苏轼词，见杨金本《草堂诗余》卷下。又作无名氏词，见《花草粹编》卷一、《续草堂诗余》卷上、《古今词统》卷四、《古今诗余醉》卷十二、《花镜隽声》卷七、《词汇》卷七、《同情集》卷四。别又误作周邦彦词，见《词的》卷二。赵万里辑《漱玉集》云：“案词意浅薄，不似他作。” 这首词的作者为谁尚需研究，但决不是李清照，否则上面提出的那些问题将很难说清楚，而且也有损于李清照的形象。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210616/20210616084958465846.png“ />  </p> <p> 	二、知人论世 当我们扫清文字障碍后，还要了解作者生平与社会背景。《孟子·万章下》云：“颂其诗，读其书，不知其人，可乎？是以论其世也，是尚友也。”将这个问题讲得最清楚的当推鲁迅，他在《题未定草（七）》中说： 世间有所谓“就事论事”的办法，现在就诗论诗，或者也可以说是无碍的罢。不过我总以为倘要论文，最好是顾及全篇，并且顾及作者的全人，以及他所处的社会状态，这才较为确凿。要不然，是很容易近乎说梦的。 应当说了解诗人的生平事迹、社会背景，对我们鉴赏诗歌是大有好处的。下面我们就举一个具体的例子来谈一谈。唐代安史之乱后，便一蹶不振，于是便出现了许多感慨沧桑变化的诗篇，其代表作之一为韦庄的《台城》： 江雨霏霏江草齐，六朝如梦鸟空啼。 无情最是台城柳，依旧烟笼十里堤。 </p"},
+  {id:86, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌鉴赏", title:"朦胧诗的鉴赏与创作", author:"张潇", date:"2021-06-16",
+   body:"<p> 	一、 朦胧诗的创作背景 朦胧诗产生于七十年代初，八十年代末，那是一个时代的转折点，农耕文明的尾巴和工业文明的开始，中国，更处于一种不安的情绪中，那时青年所崇尚的，深受感染的西方文化艺术和人文思想，却在一夜之间被文化大革命全部抹去，不管情不情愿，红色文化又成为了他们的精神寄托，在经历过痛苦的自我放逐与自我撕裂后，他们至少也算是拥有了一处灵魂可以寄托的地方，但没过多久，改革开放的浪潮又浩浩荡荡地席卷过来，他们整齐地穿着一身青灰色的衣服，呆呆地站立在原地，眼神空洞地望向远方，喃喃地自言自语道：“我是谁，我该去哪儿……” </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210616/20210616085684388438.jpg“ />  </p> <p> 	二、 朦胧诗的鉴赏 朦胧诗不同于其他类别的诗，其主要的特点正如其名——朦胧，而这朦胧我认为又分以下几点， </p> <p> 	意象朦胧，如海子作品《在昌平的孤独》中提到的“睡着的鹿王”、“梦风的猎鹿人”。还有其在《跳跃者》这一首诗中描绘的“老鼻子橡树”、“蓝鞋子”等等，其意象大都令人揣摩不透，令人无法一眼贯穿，但却富有意味，思想，内涵，美丽，值得推敲，玩味。在古诗文鉴赏中的一大重要的赏析方法即是“以意逆志”，即通过分析作者运用的意象来揣摩诗人所想表达诉说的东西，同样，我认为在赏析朦胧诗的时候同样可以运用此类方法。为什么呢？其实稍作对比便可发现，古代诗人和朦胧派诗人在选取和运用意象的标准和方法上存在着许多的共通点，第一就是含蓄，第二就是注重诗歌本身的美感。这让“以意逆志”这一方法解读朦胧诗成为可能。"},
+  {id:87, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌鉴赏", title:"谈谈诗歌鉴赏的四个层次", author:"张潇", date:"2021-06-16",
+   body:"<p>　　诗歌鉴赏可以从四个层次逐步深入：第一，语言层——理解诗歌的字面意思，把握词语的含义；第二，意象层——分析诗中所用的意象及其象征意义；第三，情感层——体会诗人所要表达的情感和思想；第四，审美层——欣赏诗歌的艺术手法和美学价值。</p><p>　　这四个层次由浅入深，层层递进，能够帮助读者全面、深入地理解和欣赏诗歌。</p>"},
+  {id:88, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗歌鉴赏", title:"可期——读杨东澄诗歌", author:"张潇", date:"2021-06-16",
+   body:"<p> 	一个偶然的机会与十八岁的杨东澄同学相识，在不多的交谈中就觉得他很有灵性；不久以后又谈到了他的诗歌、几篇散文和随笔性的文字，说实在话，心里顿然生出几分惊喜；小小的年纪，刚刚迈入大学门槛，阅历尚浅，可他行文却带着几分求知的探索。真应了南宋诗人杨万里的名句所云：“小荷才露尖尖角，早有蜻蜓立上头”。 </p> <p> 	但当我沉下来再品之，一十八岁的“小朋友”有此追求有此文笔也并不足怪。以我今天耄耄之年的眼光看十八岁的孩子觉得太“毛嫩”，可我十八岁的时候在部队密码电报机要战线都干了几年了。当时半点也不以自己小，还觉得在我们中国已是成年男子汉了呢。而且，因为工作繁重，日夜连轴转，竟累的吐血，在不得不遵医嘱休息之间，又拾起了童年时期的文学爱好，尝试着往报刊投稿，还真的在《中国青年报》、《大众日报》和《大众电影》上发表好几篇文章呢。而生活在今天的杨东澄同学比我那时候条件好多了，信息量大，读的书又多，跃跃欲试登上文坛一试身手，应该说是顺理成章，何怪之有？ </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210616/20210616090175267526.png“ />  </p> <p> 	“成功，是每个人所向往的，但不是每次都能如愿。有时，失败不是因为我们的能力不足，而是因为我们的心态不好”，做事情，不能考虑欠妥，也不能考虑过周。考虑欠妥则容易变的莽撞，考虑过周却会变得有些犹豫“（《放手去做》），当我读了他的这两段文字，我顿然感到：我们上了些岁数的人，习惯地低估今日的青少年，他们的思考，他们的实践能力，他们在稚气外表之下，超乎我们想象的进取精神，读他们的文章，了解他们的内心世界，不是像过去所说的“后生可畏”，而是“后生可期”，增加了我们对新的一代人信赖感。这对我而言，应该说是最重要的，尽管他们不是我血缘意义上的晚辈，但从整个社会整个国家而言，看到他们中的许多人也是很有思想很有责任心的。 </p"},
+  {id:89, bigId:16, smallId:161, bigName:"诗词活动", smallName:"诗词比赛", title:"第一届丹东·鸭绿江杯全国诗词大赛获奖作品", author:"杨宗成", date:"2021-06-16",
+   body:"<p>　　第一届丹东·鸭绿江杯全国诗词大赛，以“传承经典，弘扬诗词文化“为主题，吸引了全国各地诗词爱好者参加。大赛设置多个奖项，获奖作品集思广益，佳作纷呈。</p><p>　　本文对部分获奖作品进行鉴赏分析，探讨当代诗词创作的新特点和新趋势，以期为广大诗词爱好者提供借鉴和参考。</p>"},
+  {id:90, bigId:16, smallId:161, bigName:"诗词活动", smallName:"诗词比赛", title:"简书·流年似水·岁月如歌征文", author:"杨宗成", date:"2021-06-16",
+   body:"<p> 	沧浪渔人W道： 七律‖岁月如歌把韵拈(轱辘体) </p> <p style=“text-align:center;“> 	之一 岁月如歌把韵拈，婵娟朗朗入春帘。回文酣畅心随意，煮字吟哦口吐纤。遥忆学诗甘笑骂，取长补短论宽严。夜阑难得陶公趣，咀嚼徘徊愁暗添。 </p> <p style=“text-align:center;“> 	之二 梦回落拓平生路，岁月如歌把韵拈。一榻闲书咏甘苦，半杯开水叹凉炎。沉浮大悟吾师意，漂泊每思渔父髯。何日横舟洞庭浪，留连七十二峰尖。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210616/20210616090698659865.jpg“ />  </p> <p style=“text-align:center;“> 	之三 恰是龙孙拔地尖，焖羊煮笋酒中淹。一生几见哦诗醉，岁月如歌把韵拈。指顾江山卧游远，惯看风雨不须占。那堪孤影比梅瘦，搔首犹惊白发添。 </p> <p style=“text-align:center;“> 	之四 闲庭对弈日斜帘，煮茗香尘染指尖。转入谋生多苦辣，余粮尚有少鱼盐。人间似梦磨心老，岁月如歌把韵拈。一局残棋犹过半，笑看进退两相兼。 </p> <p style=“text-align:center;“> 	之五 蝴蝶夹书染制签，卧游千里日筛帘。观松泰岳润诗骨，醮笔滇池写苦甜。掌故闲寻笑生死，眉新疑动足观瞻。槛间莺语犹春梦，岁月如歌把韵拈。"},
+  {id:91, bigId:16, smallId:161, bigName:"诗词活动", smallName:"诗词比赛", title:"《中华好诗词》第四季总决赛即将开战", author:"杨宗成", date:"2021-06-16",
+   body:"<p> 	以宣传优秀传统文化为宗旨，以弘扬中华传统诗词为内容的文化类节目的强势代表《中华好诗词》，选手们经过一季紧张而有趣的比赛，终于迎来了总决赛。 </p> <p> 	这档河北卫视已经连续播出四季的节目，获得了众多热衷于传统文化的观众朋友的认可，特别是进入到第四季的决赛阶段，每一位选手的晋级或者淘汰都会引起“热议”。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210616/20210616090825262526.jpg“ />  </p> <p> 	&nbsp; </p> <p> 	在本周六即将播出的总决赛中，《中华好诗词》第四季的总冠军将会在倪海权、姚瑶、涂思宇、李明、孙东辉、宋桂艳六位选手之间产生。许多“诗词迷”通过互联网对自己支持的冠军人选表达了支持与鼓励。 </p> <p> 	本场决赛，不仅有大学士赵忠祥、杨雨以及“诗词战神”喻恩泰等观战，而且还邀请了阅文集团的白金级网络作家小刀锋利、叶非夜、银瓶前来助阵。大家一致对此次比赛表示了深切的期待。 </p> <p> 	据悉，阅文集团的白金级网络作家叶非夜现场变身女粉丝，力挺心中男神李明；一路不被观众看好的山东大妈宋桂艳，比赛中她稳扎稳打、不慌不乱，杀进总决赛，赢得了诸多观众和粉丝的敬佩；“金领学霸”涂思宇凭借自身散发的气质，也收获诸多观众的好感；生命斗士孙东辉弃手术而选比赛，此次比赛对他来说，不仅仅是一场脑力上的角逐，更是一场与自己体力的战斗，他与倪海泉、姚瑶都是夺冠呼声最高的热门选手。 </p"},
+  {id:92, bigId:16, smallId:161, bigName:"诗词活动", smallName:"诗词比赛", title:"中国诗词大会：春天赴一场诗词之约", author:"杨宗成", date:"2021-06-16",
+   body:"<p> 	一 题库扩展、非遗助阵 作为节目的核心内容，本季《中国诗词大会》选取了汉语言文学史中，最优美、最精华、最值得向观众传播普及的数百篇经典诗词，从中国的诗歌源头《诗经》开始，延续至毛泽东诗词。而鲁迅先生所创作的古体诗词则首次纳入题库范围。这些耳熟能详、曾经打动你我的古诗词，以不同形式出现在节目中，将再一次激发观众的情感共鸣，呼唤每个人心底对传统文化根脉的崇敬。 </p> <p> 	为了丰富题目的视觉呈现，节目组邀请十位非遗传承人拍摄视频短片，用手中的剪纸、蛋雕、糖画、木雕等绝活为选手出题，既是节目形式的创新，更是传统手工艺的一次集体展示。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210616/20210616091057955795.jpg“ />  </p> <p> 	二 全新玩法、难度升级 在上一季诗词大会中，“飞花令”火遍全国，成为一种文化新风尚。今年的诗词大会将在此基础上推出新玩法：“诗词接龙”和“超级飞花令”。“诗词接龙”顾名思义，场上两位选手轮流说出一句诗词，每一句诗词的首字要与对手说出诗词的尾字相同，无法接句即为失败。而“超级飞花令”则在比赛时间上大幅度缩短，要求两位对战选手无缝衔接，难度升级、竞技效果大大增强，是节目中最精彩的片段。 </p> <p> 	三 两个赛场、分团而战 节目组从全国超过十万报名者中，经过层层选拔，精挑细选出来自全国各地，涵盖不同年龄、不同行业的一百四十余位选手。他们中既有古稀老人，也有稚嫩的“10后”选手，既有风雨兼程的快递小哥，也有痴迷中国文化的外国人。他们将带来别样精彩的关于诗词的人生故事。 </p"},
+  {id:93, bigId:16, smallId:162, bigName:"诗词活动", smallName:"诗词研讨", title:"青年诗词论坛·刘泽宇诗词研讨会报告", author:"杨宗成", date:"2021-06-16",
+   body:"<p>　　青年诗词论坛是专门为青年诗词创作者搭建的交流平台，旨在促进青年一代对中华传统诗词的学习、创作与传承。</p><p>　　刘泽宇诗词研讨会是论坛的重要活动之一，与会者就当代青年诗词创作的现状、问题与前景进行了深入探讨，并对刘泽宇的诗词创作风格和艺术成就进行了细致分析。</p>"},
+  {id:94, bigId:16, smallId:162, bigName:"诗词活动", smallName:"诗词研讨", title:"央视《中国诗词大会》节目研讨会在京召开", author:"杨宗成", date:"2021-06-16",
+   body:"<p> 	本报北京5月17日电（记者陈旭）“节目立意好，能接受到文化的熏陶，能感受到中国文化的博大精深。”今年2月至4月，中央电视台推出《中国诗词大会》，节目播出后备受人们关注，受到观众好评。17日，由本报协办、中央电视台发展研究中心与科教频道主办的《中国诗词大会》研讨会在京召开。 </p> <p> 	研讨会上，中央电视台科教频道总监阚兆江，教育部语言文字应用管理司司长姚喜双，中华诗词学会、中华诗词研究院顾问周笃文先后致辞。 </p> <p> 	与会专家学者认为，《中国诗词大会》取得的丰硕成果，归根结底是中华优秀传统文化成风化人的成功。节目深入浅出地展示经典诗词活在当下的魅力，在传承中华文化基因的同时，结合时代新风，弘扬了社会主义核心价值观。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210616/20210616091588148814.jpg“ />  </p> <p> 	中央电视台科教频道副总监梁红、人民日报社文艺部理论评论室主编刘琼、河南大学文学院教授王立群对“原创文化节目《中国诗词大会》的文化担当和价值引领”这一议题进行讨论。北京师范大学文学院教授康震、南京师范大学文学院教授郦波、中央民族大学历史文化学院副教授蒙曼、央视网副总编辑王一如、国广市场调查（北京）有限公司首席研究员靳智伟，以及节目主创、参赛者代表在研讨会上发言，热议《中国诗词大会》在内容、形式以及新媒体互动上的创新与突破，回答了拿什么来吸引受众关注古典诗词的疑问。 </p"},
+  {id:95, bigId:16, smallId:162, bigName:"诗词活动", smallName:"诗词研讨", title:"新时代与诗词复兴研讨会召开", author:"张潇", date:"2021-06-16",
+   body:"<p>　　新时代背景下，中华诗词正在经历新一轮的复兴。《中国诗词大会》等文化节目的热播，激发了广大民众对传统诗词的热情，诗词创作和学习蔚然成风。</p><p>　　本次研讨会汇聚了来自全国各地的诗词学者、创作者和爱好者，就如何在新时代推动诗词事业健康发展进行了深入研讨。与会者一致认为，诗词复兴需要在继承传统的基础上，勇于创新，与时代精神相结合。</p>"},
+  {id:96, bigId:16, smallId:162, bigName:"诗词活动", smallName:"诗词研讨", title:"聚焦创作现场·关注当代诗词文学研究", author:"张潇", date:"2021-06-16",
+   body:"<p>　　当代诗词文学研究正迎来新的发展机遇。学界对于传统诗词的整理、研究和传播工作不断深入，新的研究成果层出不穷。</p><p>　　本次活动聚焦诗词创作现场，通过与诗人对话、观摩创作过程等方式，深入了解当代诗词创作的实际状况，探讨如何推动当代诗词研究与创作的良性互动。</p>"},
+  {id:97, bigId:16, smallId:161, bigName:"诗词活动", smallName:"诗词生活", title:"《中国诗词大会》第六季·诗词为生活赋能", author:"杨宗成", date:"2021-06-16",
+   body:"<p>　　《中国诗词大会》第六季以“诗词为生活赋能“为主题，进一步拓展了节目的文化内涵，将诗词之美与现代生活深度融合。</p><p>　　节目邀请各行各业的诗词达人，展示诗词在日常生活中的应用与意义。嘉宾康震、王立群、蒙曼等文化学者的点评精彩纷呈，帮助观众更好地理解诗词的文化价值和生活意义。</p>"},
+  {id:98, bigId:16, smallId:161, bigName:"诗词活动", smallName:"诗词生活", title:"诗词大会第五季·我们的生活因此而变", author:"杨宗成", date:"2021-06-16",
+   body:"<p> 	我们看到了一些“熟人”：嘉宾康震、蒙曼，风采依旧；当了两季亚军的彭敏，笑称要“卫冕亚军”；第三季横空出世的冠军、外卖小哥雷海为，已经是一名教师，这次作为预备团成员登场…… </p> <p> 	也有一些新变化。诗词大会总导演颜芳在接受中青报·中青网记者独家专访时表示，本季诗词大会启用了年轻主持人龙洋，而且创造了节目有史以来最大的同台年龄差，百人团中90岁高龄的“新中国第一代飞行员”与5岁半幼童同台，“一老一小让人感受到诗词在生命中的力量”；全新登场的情景题，让专家走出演播厅，到祖国的大地上出题，使观众在山水建筑中更真切地感受诗词之美，出题人包括港珠澳大桥总设计师林鸣、蛟龙号潜水器主驾驶员唐嘉陵、最美航天员王亚平以及南极站的工作人员等。 </p> <p align=“center“> 	<img src=“/kindeditor/attached/image/20210616/20210616092444994499.jpg“ />  </p> <p> 	而生活中，无论台上的擂主，还是台下的观众，都因为节目发生了一些改变。 </p> <p> 	颜芳说：“青年团中的很多选手，因为这几年看诗词大会而对古诗词产生深深的热爱，在高考报志愿时选了中文专业；在家庭团中，有一些情侣和夫妻也因为诗词结缘，还有一对小夫妻为了进入今年的家庭团，提前领了结婚证……” </p> <p> 	第五季第一期中，第一个上场的是一个5岁半的孩子。这个几乎和诗词大会同龄的小男孩王恒屹，已经能背580多首诗词。这几天又增加了。因为肺炎疫情，小屹整个寒假都没有出门，从以前的每天背一首，增加到了每天背两首。 </"},
+  {id:99, bigId:16, smallId:161, bigName:"诗词活动", smallName:"诗词生活", title:"现实生活为中华诗词注入新活力", author:"杨宗成", date:"2021-06-16",
+   body:"<p>　　现实生活是诗歌创作的源泉。当代诗人从火热的现实生活中汲取灵感，创作出大量反映时代精神、贴近人民生活的优秀作品。</p><p>　　这些作品或颂扬伟大时代的变革，或关注平凡人物的喜怒哀乐，或探索人与自然的和谐关系，为中华诗词注入了新的活力，也为传统诗词的现代转型提供了有益探索。</p>"},
+  {id:100, bigId:16, smallId:161, bigName:"诗词活动", smallName:"诗词生活", title:"麦冬·引发我写诗的机缘", author:"杨宗成", date:"2021-06-16",
+   body:"<p>　　麦冬，当代诗人，以清新自然的诗风见长。他的诗作多取材于日常生活的点滴，以细腻的观察和真挚的情感，将平凡的事物升华为诗意的表达。</p><p>　　“引发我写诗的机缘是对美好生活的向往“——这句话道出了麦冬创作的初衷。在他看来，诗歌是生活的提炼，是心灵的净化，是对美好的永恒追求。</p>"}
+];
+
+function getParam(name) {
+  var r = new RegExp('[?&]' + name + '=([^&]*)').exec(window.location.search);
+  return r ? decodeURIComponent(r[1]) : null;
+}
+
+var id = parseInt(getParam('id')) || 13;
+var article = null;
+for (var i = 0; i < articles.length; i++) {
+  if (articles[i].id === id) { article = articles[i]; break; }
+}
+
+if (article) {
+  document.title = article.title;
+  
+  document.getElementById('dangQian').innerHTML =
+    '当前位置：<a href="mulu.html?lm=' + article.bigId + '&pageNumber=1">' + article.bigName + '</a>' +
+    ' - <a href="mulu.html?lm=' + article.smallId + '&pageNumber=1">' + article.smallName + '</a>';
+  
+  document.getElementById('nrZz').innerHTML = '时间：' + article.date + '　作者：' + article.author;
+  
+  document.getElementById('nrBt').innerHTML = article.title;
+  
+  var cleanBody = article.body.replace(/<img[^>]*\/kindeditor[^>]*>/gi, '').replace(/<img[^>]*kindeditor[^>]*\/>/gi, '');
+  document.getElementById('nrWz').innerHTML = cleanBody;
+}
+
+var hdImg = document.getElementById('hdImg1');
+function setH() { document.getElementById('huandengBox').style.height = (hdImg.naturalHeight || 855) + 'px'; }
+if (hdImg.complete && hdImg.naturalHeight) { setH(); } else { hdImg.addEventListener('load', setH); }
+
+var erJiItems = document.querySelectorAll('.erJi');
+for (var j = 0; j < erJiItems.length; j++) {
+  erJiItems[j].addEventListener('mouseover', function() {
+    var ul = this.querySelector('ul'); if (ul) ul.style.display = 'block';
+  });
+  erJiItems[j].addEventListener('mouseout', function() {
+    var ul = this.querySelector('ul'); if (ul) ul.style.display = 'none';
+  });
+}
+</script>
+</body>
+</html>

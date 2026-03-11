@@ -1,0 +1,329 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>目录</title>
+<style>
+
+* { padding:0; margin:0; text-decoration:none; list-style:none; }
+body { background:#ffffff; font-family:'微软雅黑'; font-size:16px; color:#222; overflow-x:hidden; }
+a { color:#222; }
+a:hover { color:#bd1000; }
+
+.head { width:1990px; position:relative; left:50%; margin-left:-995px; }
+.touTiao { background:#d2cece; height:80px; }
+.logo { width:1500px; margin:auto }
+.logo_tu { float:left; margin-left:150px; margin-top:8px }
+.logo_tu span { font-weight:bold; font-size:28px; font-family:'华文新魏'; float:right; margin:20px 30px; }
+.denglu { width:150px; margin-left:1300px; padding:20px; font-size:14px; }
+
+.huandeng { width:1990px; position:relative; left:50%; margin-left:-995px; overflow-x:hidden;height:855px; }
+.hd_huagui { width:11940px; position:absolute; }
+.hd_huagui li { float:left; height:855px}
+.hd_huagui li img { width:1990px; height:auto; display:block; }
+
+.menu { background:#ddd; height:41px; }
+.menu_in { width:1330px; margin:auto; }
+.menu_in li { float:left; }
+.menu_in li a { display:block; width:190px; text-align:center; line-height:41px; font-weight:bold; font-size:16px; color:#000; }
+.menu_in li a:hover { background:#000; color:#ddd; }
+.erJi { position:relative; }
+.erJi ul { width:190px; position:absolute; z-index:100; background:rgba(200,200,200,0.6); font-size:16px; display:none; }
+.erJi ul li { border-bottom:1px dashed #000; }
+
+.main { padding:60px }
+.main_in { width:1340px; margin:auto; position:relative; }
+
+.sr_bt { background:url(img/kuang.png) no-repeat; width:200px; height:60px; margin:auto; line-height:60px; font-size:16px; text-align:center; font-weight:bold }
+
+.main_zuo { width:900px; float:left }
+.zuo_tu { padding:20px; }
+
+.zuo_tu li { float:left; background:url(img/tukuang.png) no-repeat; margin:30px; width:360px; height:550px; position:relative; overflow:hidden; }
+
+.zuo_tu li a {
+    position:absolute;
+    margin-top:120px;
+    margin-left:65px;
+    display:block;
+    width:286px;
+    height:364px;
+    overflow:hidden;
+}
+
+.fenYe { text-align:center }
+.tongJi { text-align:center; margin:20px }
+.tongJi span { font-weight:bold; color:#bd1000; }
+
+.main_you { float:right; margin-top:500px; margin-right:20px }
+
+.shicigefu { margin-top:40px }
+.sc_bt { border-bottom:solid 4px #ffbe20; width:140px; height:60px; margin:auto; text-align:center; line-height:60px; font-size:26px; margin-bottom:60px }
+.sc_nr { padding:60px }
+.sc_nr_zuo { float:left; font-size:20px; margin-top:80px; margin-left:60px }
+.sc_nr_zuo li { margin-top:10px }
+.sc_nr_you { float:right }
+
+.fenYe a { margin:0 5px; }
+.fenYe select { margin-left:8px; }
+
+.footer { width:1990px; height:500px; margin-top:20px; background:url(img/jiaobu.png); position:relative; left:50%; top:72px; transform:translateX(-50%); }
+.footer_top { position:absolute; left:881px; top:60px; }
+.wenzi_shang { height:25px; width:650px; position:absolute; left:700px; top:280px; }
+.banQuan_shang li { float:left; }
+.banQuan_shang li a { width:81px; margin-right:8px; margin-left:23px; height:25px; line-height:25px; text-align:center; font-size:18px; color:#000; }
+.banQuan_shang li a:hover { color:#06C }
+.wenzi_xia { width:900px; height:15px; position:absolute; left:650px; top:320px; }
+.wenzi_xia li { float:left; }
+.wenzi_xia li a { width:81px; margin-right:8px; margin-left:23px; height:15px; line-height:15px; text-align:center; font-size:18px; color:#000; }
+.wenzi_xia li a:hover { color:#06C }
+</style>
+</head>
+<body>
+
+<div class="head">
+  <div class="touTiao">
+    <div class="logo">
+      <div class="logo_tu">
+        <img src="img/logo1.png"> <span>诗词之旅</span>
+      </div>
+      <div class="denglu">
+        <a href="#">注册</a>　|　 <a href="#">登录</a><br>
+        <a href="#">中文</a>　|　 <a href="#">English</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="huandeng" id="huandengBox">
+    <ul class="hd_huagui">
+      <li><img src="img/neirong.png" id="hdImg1"></li>
+      <div style="clear:both"></div>
+    </ul>
+  </div>
+  <div class="menu">
+    <ul class="menu_in">
+      <li><a href="index.html">首页</a></li>
+      <li class="erJi">
+        <a href="mulu.html?lm=11&pageNumber=1">诗人简介</a>
+        <ul>
+          <li><a href="mulu.html?lm=111&pageNumber=1">现代诗人</a></li>
+          <li><a href="mulu.html?lm=112&pageNumber=1">古代诗人</a></li>
+        </ul>
+      </li>
+      <li class="erJi">
+        <a href="mulu.html?lm=12&pageNumber=1">现代诗歌</a>
+        <ul>
+          <li><a href="mulu.html?lm=121&pageNumber=1">抒情诗</a></li>
+          <li><a href="mulu.html?lm=122&pageNumber=1">叙事诗</a></li>
+          <li><a href="mulu.html?lm=123&pageNumber=1">散文诗</a></li>
+        </ul>
+      </li>
+      <li class="erJi">
+        <a href="mulu.html?lm=13&pageNumber=1">古代诗词</a>
+        <ul>
+          <li><a href="mulu.html?lm=131&pageNumber=1">唐诗</a></li>
+          <li><a href="mulu.html?lm=132&pageNumber=1">宋词</a></li>
+          <li><a href="mulu.html?lm=133&pageNumber=1">元曲</a></li>
+        </ul>
+      </li>
+      <li class="erJi">
+        <a href="mulu.html?lm=14&pageNumber=1">诗词课堂</a>
+        <ul>
+          <li><a href="mulu.html?lm=141&pageNumber=1">教你写诗</a></li>
+          <li><a href="mulu.html?lm=142&pageNumber=1">格律入门</a></li>
+        </ul>
+      </li>
+      <li class="erJi">
+        <a href="mulu.html?lm=15&pageNumber=1">诗词理论</a>
+        <ul>
+          <li><a href="mulu.html?lm=151&pageNumber=1">诗论</a></li>
+          <li><a href="mulu.html?lm=152&pageNumber=1">词论</a></li>
+        </ul>
+      </li>
+      <li class="erJi">
+        <a href="mulu.html?lm=16&pageNumber=1">诗词活动</a>
+        <ul>
+          <li><a href="mulu.html?lm=161&pageNumber=1">诗词比赛</a></li>
+          <li><a href="mulu.html?lm=162&pageNumber=1">诗词研讨</a></li>
+        </ul>
+      </li>
+      <div style="clear:both"></div>
+    </ul>
+  </div>
+</div>
+
+<div class="main">
+  <div class="main_in">
+    <div class="shirenjianjie">
+      <div class="sr_bt" id="srBt"></div>
+      <div class="main_zuo">
+        <ul class="zuo_tu" id="zuoTu">
+          <div style="clear:both"></div>
+        </ul>
+        <div class="fenYe" id="fenYe"></div>
+        <div class="tongJi" id="tongJi"></div>
+      </div>
+     
+      <div class="main_you">
+        <img src="img/meihua.png">
+      </div>
+      <div style="clear:both"></div>
+    </div>
+
+    <div class="shicigefu">
+      <div class="sc_bt">诗词歌赋</div>
+      <div class="sc_nr">
+        <ul class="sc_nr_zuo">
+          <li>INFLUENCE OF CHINESE CULTURE</li>
+          <li>CULTURE</li>
+          <li>·诗词蕴含了中华文化的基因</li>
+          <li>·读诗和品诗便是体会生活的内在</li>
+          <li>·感受传统文化带来的冲击</li>
+        </ul>
+        
+        <div class="sc_nr_you">
+          <img src="img/shicigefu.png">
+        </div>
+        <div style="clear:both"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <div class="footer_top"><img src="img/logo.png"></div>
+  <div class="wenzi_shang">
+    <ul class="banQuan_shang">
+      <li><a href="#">版权声明</a></li>
+      <li><a href="#">收藏本站</a></li>
+      <li><a href="#">加入我们</a></li>
+      <li><a href="#">了解更多</a></li>
+      <li><a href="#">联系我们</a></li>
+      <li><a href="#">在线留言</a></li>
+    </ul>
+  </div>
+  <div class="wenzi_xia">
+    <ul class="banQuan_xia">
+      <li><a href="#">COPYRIGHT © 2021</a></li>
+      <li><a href="#">川ICP备06141127号-1</a></li>
+      <li><a href="#">官方微博：中国诗词之旅</a></li>
+      <li><a href="#">联系电话：400-836-2578</a></li>
+    </ul>
+  </div>
+</div>
+
+<script>
+
+var articles = [
+  {id:1, bigId:11, smallId:111, bigName:"诗人简介", smallName:"现代诗人", img:"img/neirong_1.png"},
+  {id:2, bigId:11, smallId:111, bigName:"诗人简介", smallName:"现代诗人", img:"img/neirong_2.png"},
+  {id:3, bigId:11, smallId:112, bigName:"诗人简介", smallName:"古代诗人", img:"img/neirong_3.png"},
+  {id:4, bigId:11, smallId:112, bigName:"诗人简介", smallName:"古代诗人", img:"img/neirong_4.png"},
+  {id:5, bigId:11, smallId:111, bigName:"诗人简介", smallName:"现代诗人", img:"img/neirong_1.png"},
+  {id:6, bigId:11, smallId:111, bigName:"诗人简介", smallName:"现代诗人", img:"img/neirong_2.png"},
+  {id:7, bigId:12, smallId:121, bigName:"现代诗歌", smallName:"抒情诗", img:"img/neirong_3.png"},
+  {id:8, bigId:12, smallId:121, bigName:"现代诗歌", smallName:"抒情诗", img:"img/neirong_4.png"},
+  {id:9, bigId:12, smallId:122, bigName:"现代诗歌", smallName:"叙事诗", img:"img/neirong_1.png"},
+  {id:10, bigId:13, smallId:131, bigName:"古代诗词", smallName:"唐诗", img:"img/neirong_2.png"},
+  {id:11, bigId:13, smallId:132, bigName:"古代诗词", smallName:"宋词", img:"img/neirong_3.png"},
+  {id:12, bigId:13, smallId:133, bigName:"古代诗词", smallName:"元曲", img:"img/neirong_4.png"},
+  {id:13, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"教你写诗", img:"img/neirong_1.png"},
+  {id:14, bigId:14, smallId:141, bigName:"诗词课堂", smallName:"教你写诗", img:"img/neirong_2.png"},
+  {id:15, bigId:14, smallId:142, bigName:"诗词课堂", smallName:"格律入门", img:"img/neirong_3.png"},
+  {id:16, bigId:15, smallId:151, bigName:"诗词理论", smallName:"诗论", img:"img/neirong_4.png"},
+  {id:17, bigId:15, smallId:152, bigName:"诗词理论", smallName:"词论", img:"img/neirong_1.png"},
+  {id:18, bigId:16, smallId:161, bigName:"诗词活动", smallName:"诗词比赛", img:"img/neirong_2.png"},
+  {id:19, bigId:16, smallId:162, bigName:"诗词活动", smallName:"诗词研讨", img:"img/neirong_3.png"},
+  {id:20, bigId:12, smallId:123, bigName:"现代诗歌", smallName:"散文诗", img:"img/neirong_4.png"},
+  {id:21, bigId:11, smallId:111, bigName:"诗人简介", smallName:"现代诗人", img:"img/neirong_3.png"},
+  {id:22, bigId:11, smallId:111, bigName:"诗人简介", smallName:"现代诗人", img:"img/neirong_4.png"},
+  {id:23, bigId:11, smallId:111, bigName:"诗人简介", smallName:"现代诗人", img:"img/neirong_1.png"},
+  {id:24, bigId:11, smallId:111, bigName:"诗人简介", smallName:"现代诗人", img:"img/neirong_2.png"},
+  {id:25, bigId:11, smallId:111, bigName:"诗人简介", smallName:"现代诗人", img:"img/neirong_3.png"},
+  {id:26, bigId:11, smallId:111, bigName:"诗人简介", smallName:"现代诗人", img:"img/neirong_4.png"}
+];
+
+var catNames = {
+  11:"诗人简介", 111:"现代诗人", 112:"古代诗人",
+  12:"现代诗歌", 121:"抒情诗",  122:"叙事诗",  123:"散文诗",
+  13:"古代诗词", 131:"唐诗",    132:"宋词",    133:"元曲",
+  14:"诗词课堂", 141:"教你写诗",142:"格律入门",
+  15:"诗词理论", 151:"诗论",    152:"词论",
+  16:"诗词活动", 161:"诗词比赛",162:"诗词研讨"
+};
+
+function getParam(name) {
+  var r = new RegExp('[?&]' + name + '=([^&]*)').exec(window.location.search);
+  return r ? decodeURIComponent(r[1]) : null;
+}
+
+var lm         = parseInt(getParam('lm'))         || 11;
+var pageNumber = parseInt(getParam('pageNumber')) || 1;
+var pageSize   = 4;
+
+var filtered = [];
+for (var i = 0; i < articles.length; i++) {
+  var a = articles[i];
+  if (lm < 100 ? a.bigId === lm : a.smallId === lm) filtered.push(a);
+}
+
+var dangQian;
+if (lm < 100) {
+  dangQian = catNames[lm] || '';
+} else {
+  dangQian = (catNames[Math.floor(lm / 10)] || '') + '-' + (catNames[lm] || '');
+}
+document.getElementById('srBt').textContent = dangQian;
+document.title = dangQian;
+
+var pageCount = Math.ceil(filtered.length / pageSize) || 1;
+if (pageNumber < 1) pageNumber = 1;
+if (pageNumber > pageCount) pageNumber = pageCount;
+
+var pageList = filtered.slice((pageNumber - 1) * pageSize, pageNumber * pageSize);
+
+var listHtml = '';
+for (var k = 0; k < pageList.length; k++) {
+  var ar = pageList[k];
+  listHtml += "<li><a href='neirong.html?id=" + ar.id + "'><img src='" + ar.img + "'></a></li>";
+}
+listHtml += '<div style="clear:both"></div>';
+document.getElementById('zuoTu').innerHTML = listHtml;
+
+var lmStr = 'mulu.html?lm=' + lm + '&pageNumber=';
+var yi    = "<a href='" + lmStr + "1'>第一页</a>";
+var shang = "<a href='" + lmStr + (pageNumber - 1) + "'>上一页</a>";
+var xia   = "<a href='" + lmStr + (pageNumber + 1) + "'>下一页</a>";
+var mo    = "<a href='" + lmStr + pageCount + "'>末尾页</a>";
+var tiao  = "<select class='xuanze' onchange=\"if(this.value)location.href=this.value\"><option value=''>请选择...</option>";
+for (var p = 1; p <= pageCount; p++) {
+  tiao += "<option value='" + lmStr + p + "'" + (p === pageNumber ? " selected" : "") + ">" + p + "</option>";
+}
+tiao += "</select>";
+
+var fenYe = '';
+if (pageCount === 1) fenYe = '';
+if (pageCount >= 2 && pageNumber === 1)                             fenYe = xia + "　" + mo + "　" + tiao;
+if (pageCount >= 2 && pageNumber !== 1 && pageNumber !== pageCount) fenYe = yi + "　" + shang + "　" + xia + "　" + mo + "　" + tiao;
+if (pageCount >= 2 && pageNumber === pageCount)                     fenYe = yi + "　" + shang + "　" + tiao;
+document.getElementById('fenYe').innerHTML = fenYe;
+
+document.getElementById('tongJi').innerHTML =
+  '共<span>' + filtered.length + '</span>条记录　每页<span>' + pageSize + '</span>条记录　共<span>' + pageCount + '</span>页　当前第<span>' + pageNumber + '</span>页';
+
+var hdImg = document.getElementById('hdImg1');
+function setH() { document.getElementById('huandengBox').style.height = (hdImg.naturalHeight || 855) + 'px'; }
+if (hdImg.complete && hdImg.naturalHeight) { setH(); } else { hdImg.addEventListener('load', setH); }
+
+var erJiItems = document.querySelectorAll('.erJi');
+for (var j = 0; j < erJiItems.length; j++) {
+  erJiItems[j].addEventListener('mouseover', function() {
+    var ul = this.querySelector('ul'); if (ul) ul.style.display = 'block';
+  });
+  erJiItems[j].addEventListener('mouseout', function() {
+    var ul = this.querySelector('ul'); if (ul) ul.style.display = 'none';
+  });
+}
+</script>
+</body>
+</html>

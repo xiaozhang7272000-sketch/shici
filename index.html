@@ -1,0 +1,354 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>首页</title>
+<style>
+
+* { padding:0; margin:0; text-decoration:none; list-style:none; }
+body { background:#ffffff; font-family:'华文楷体'; font-size:16px; color:#222; overflow-x:hidden; }
+a { color:#222; }
+a:hover { color:#bd1000; }
+
+.head { width:1990px; position:relative; left:50%; margin-left:-995px; }
+.touTiao { background:#ddd; height:80px; }
+.logo { width:1500px; margin:auto }
+.logo_tu { float:left; margin-left:150px; margin-top:8px }
+.logo_tu span { font-weight:bold; font-size:28px; font-family:'华文新魏'; float:right; margin:20px 30px; }
+.denglu { width:150px; margin-left:1300px; padding:20px; font-size:14px; }
+
+.huandeng { width:1990px; position:relative; left:50%; margin-left:-995px; overflow-x:hidden;height:855px; }
+.hd_huagui { width:11940px; position:absolute; left:0; top:0; }
+.hd_huagui li { float:left;height:855px }
+
+.hd_huagui li img { width:1990px; height:auto; display:block; }
+
+.menu { background:#ddd; height:41px; }
+.menu_in { width:1330px; margin:auto; }
+.menu_in li { float:left; }
+.menu_in li a { display:block; width:190px; text-align:center; line-height:41px; font-weight:bold; font-size:16px; color:#000; }
+.menu_in li a:hover { background:#000; color:#ddd; }
+.erJi { position:relative; }
+.erJi ul { width:190px; position:absolute; z-index:100; background:rgba(200,200,200,0.6); font-size:16px; display:none; }
+.erJi ul li { border-bottom:1px dashed #000; }
+
+.main { }
+.main_in { width:1200px; margin:40px auto; }
+.shang_w img { float:left; position:relative; margin-left:60px }
+.shang_w span { position:absolute; margin-left:-120px; margin-top:18px; color:#fff }
+.shang_w a { float:right; margin-top:10px; margin-right:100px; background:#0a0a0a; border-radius:7px; color:#fff; padding:5px 15px; font-size:16px }
+.shang_w a:hover { color:#000; background:#ddd; }
+.shang_t { padding:15px 70px; line-height:35px; font-size:20px; }
+.shang_t span { display:block; margin-top:-30px; }
+.tu { float:left; margin-right:50px; padding:10px 50px 10px 20px; }
+.tu img { transition:all 0.5s ease-in-out; }
+.tu img:hover { cursor:pointer; transform:scale(1.1,1.1) }
+.main_zhong { height:650px; }
+.zhong_title { text-align:center; font-weight:bold; font-size:36px }
+.zhong_t { width:1150px; margin:auto }
+.zhong_t img { margin-top:20px; padding:10px 25px; position:relative; margin-left:5px; transition:all 0.5s ease-in-out; cursor:pointer; }
+.zhong_t img:hover { transform:scale(1.1,1.1) }
+.t2,.t4 { position:absolute; top:50px }
+.beiJingtu { margin-top:-50px; }
+.beiJingtu img { position:relative; left:50%; transform:translateX(-50%); }
+.main_xia { }
+.xia_title { text-align:center; font-weight:bold; font-size:36px; padding:30px }
+.xia_t { padding:20px }
+.xia_w { float:left; font-size:20px; line-height:35px; margin-left:100px; }
+.tu1 { float:right; margin-right:45px; }
+.tu1 img { transition:all 0.5s ease-in-out; }
+.tu1 img:hover { cursor:pointer; transform:scale(1.1,1.1) }
+.xiatu { text-align:center; }
+.xiatu img { margin:10px; position:relative; filter:blur(2px); }
+.xiatu a { position:absolute; margin-left:-160px; margin-top:62px; color:#fff; font-size:18px; }
+.xia2_title { text-align:center; font-weight:bold; font-size:36px; padding:30px }
+.day_t { height:754px }
+.tu2 { float:left; margin-right:50px; padding:0px 0px 50px 50px; }
+.tu2 img { transition:all 0.5s ease-in-out; }
+.tu2 img:hover { cursor:pointer; transform:scale(1.1,1.1) }
+.day_t span { display:block; font-weight:bold; font-size:22px; margin-top:50px; margin-bottom:10px; }
+.day_t ul { line-height:35px; font-size:20px; }
+.day_t ul a { float:right; margin-right:90px; margin-top:10px; }
+.main_you { position:relative; width:1920px; left:52%; top:-650px; transform:translateX(-50%); pointer-events:none; }
+.main_you img { float:right; }
+
+.footer { width:1990px; height:500px; margin-top:20px; background:url(img/jiaobu.png); position:relative; left:50%; top:72px; transform:translateX(-50%); }
+.footer_top { position:absolute; left:881px; top:60px; }
+.wenzi_shang { height:25px; width:650px; position:absolute; left:700px; top:280px; }
+.banQuan_shang li { float:left; }
+.banQuan_shang li a { width:81px; margin-right:8px; margin-left:23px; height:25px; line-height:25px; text-align:center; font-size:18px; color:#000; }
+.banQuan_shang li a:hover { color:#06C }
+.wenzi_xia { width:900px; height:15px; position:absolute; left:650px; top:320px; }
+.wenzi_xia li { float:left; }
+.wenzi_xia li a { width:81px; margin-right:8px; margin-left:23px; height:15px; line-height:15px; text-align:center; font-size:18px; color:#000; }
+.wenzi_xia li a:hover { color:#06C }
+</style>
+</head>
+<body>
+
+<div class="head">
+  <div class="touTiao">
+    <div class="logo">
+      <div class="logo_tu">
+        
+        <img src="img/logo1.png"> <span>诗词之旅</span>
+      </div>
+      <div class="denglu">
+        <a href="#">注册</a>　|　 <a href="#">登录</a><br>
+        <a href="#">中文</a>　|　 <a href="#">English</a>
+      </div>
+    </div>
+  </div>
+  
+  <div class="huandeng" id="huandengBox">
+    <ul class="hd_huagui" id="hdHuagui">
+      <li><img src="img/huandeng_1.png" id="hdImg1"></li>
+      <li><img src="img/huandeng_2.png"></li>
+      <li><img src="img/huandeng_3.png"></li>
+      <li><img src="img/huandeng_4.png"></li>
+      <li><img src="img/huandeng_5.png"></li>
+      <li><img src="img/huandeng_6.png"></li>
+      <div style="clear:both"></div>
+    </ul>
+  </div>
+  
+  <div class="menu">
+    <ul class="menu_in">
+      <li><a href="index.html">首页</a></li>
+      <li class="erJi">
+        <a href="mulu.html?lm=11&pageNumber=1">诗人简介</a>
+        <ul>
+          <li><a href="mulu.html?lm=111&pageNumber=1">现代诗人</a></li>
+          <li><a href="mulu.html?lm=112&pageNumber=1">古代诗人</a></li>
+        </ul>
+      </li>
+      <li class="erJi">
+        <a href="mulu.html?lm=12&pageNumber=1">现代诗歌</a>
+        <ul>
+          <li><a href="mulu.html?lm=121&pageNumber=1">抒情诗</a></li>
+          <li><a href="mulu.html?lm=122&pageNumber=1">叙事诗</a></li>
+          <li><a href="mulu.html?lm=123&pageNumber=1">散文诗</a></li>
+        </ul>
+      </li>
+      <li class="erJi">
+        <a href="mulu.html?lm=13&pageNumber=1">古代诗词</a>
+        <ul>
+          <li><a href="mulu.html?lm=131&pageNumber=1">唐诗</a></li>
+          <li><a href="mulu.html?lm=132&pageNumber=1">宋词</a></li>
+          <li><a href="mulu.html?lm=133&pageNumber=1">元曲</a></li>
+        </ul>
+      </li>
+      <li class="erJi">
+        <a href="mulu.html?lm=14&pageNumber=1">诗词课堂</a>
+        <ul>
+          <li><a href="mulu.html?lm=141&pageNumber=1">教你写诗</a></li>
+          <li><a href="mulu.html?lm=142&pageNumber=1">格律入门</a></li>
+        </ul>
+      </li>
+      <li class="erJi">
+        <a href="mulu.html?lm=15&pageNumber=1">诗词理论</a>
+        <ul>
+          <li><a href="mulu.html?lm=151&pageNumber=1">诗论</a></li>
+          <li><a href="mulu.html?lm=152&pageNumber=1">词论</a></li>
+        </ul>
+      </li>
+      <li class="erJi">
+        <a href="mulu.html?lm=16&pageNumber=1">诗词活动</a>
+        <ul>
+          <li><a href="mulu.html?lm=161&pageNumber=1">诗词比赛</a></li>
+          <li><a href="mulu.html?lm=162&pageNumber=1">诗词研讨</a></li>
+        </ul>
+      </li>
+      <div style="clear:both"></div>
+    </ul>
+  </div>
+</div>
+
+<div class="main">
+  <div class="main_in">
+    <div class="main_shang">
+      <div class="shang_w">
+        <img src="img/kuangjia.png"><span>中国好诗</span>
+        <a href="mulu.html?lm=12&pageNumber=1">更 多</a>
+        <div style="clear:both"></div>
+      </div>
+      <div class="shang_t">
+        <div class="tu">
+          <img src="img/haoshi1.png">
+        </div>
+        　　<span>
+          <p>　　诗文化深刻、生动地体现着中国文化基本精神。诗文学是语言的艺</p>
+          <p> 术，是民族的精神与心灵史，也是文化的主要形态之一。中国文学历经</p>
+          <p> 3000多年的不曾中断，是世界上历史最悠久的文学之一，是中国文化中</p>
+          <p>最重要、最璀璨的部分。在文学的三个基本门类--诗歌、散文和叙事文</p>
+          <p>学中，中国传统文学在诗歌和散文方面成就尤为辉煌。 </p>
+          <p>　　没有第一首诗，只有最早的诗歌总集 《诗经》，是现实主义的作品。</p>
+          <p>源于巫术不论是中国还是外国，诗文化的起源都可以追述到远古的巫术，</p>
+          <p>而巫术的特出表现就是以"歌、舞"为形式的祓傩仪式。</p>
+        </span>
+        <div style="clear:both"></div>
+      </div>
+    </div>
+
+    <div class="main_zhong">
+      <div class="zhong_title">中国风·编辑推荐</div>
+      <div class="zhong_t">
+        
+        <img src="img/tuijian_5.png" class="t1" onclick="location.href='neirong.html?id=5'">
+        <img src="img/tuijian_2.png" class="t2" onclick="location.href='neirong.html?id=2'">
+        <img src="img/tuijian_3.png" class="t3" onclick="location.href='neirong.html?id=3'">
+        <img src="img/tuijian_4.png" class="t4" onclick="location.href='neirong.html?id=4'">
+      </div>
+    </div>
+  </div>
+
+  <div class="beiJingtu">
+    <img src="img/zhuangshi.png">
+  </div>
+
+  <div class="main_in">
+    <div class="main_xia">
+      <div class="xia_title">中国风·诗歌人生</div>
+      <div class="xia_t">
+        <div class="xia_w">
+          <p><h3>汉魏之际是中国文化史上的重要转型时期。</h3></p>
+          <p> 　　由西汉建立的"独尊儒术"的文化政策，受到</p>
+          <p>汉末政治腐败和体系化的外来文化佛教的东渐这两</p>
+          <p>大冲击，趋于式微。</p>
+          <p>　　社会动乱引起人生无常的感喟。但这只是一方</p>
+          <p>面，更重要的是佛教思想中的"人生"说和"轮回"</p>
+          <p>说，搞得人们心理不得平衡，于是产生了"生死情</p>
+          <p>结"。</p>
+          <p>　　汉（末）魏六朝在政治上是中国历史上的乱世</p>
+          <p>和黑暗时期，但在思想文化艺术史上却非常重要，</p>
+          <p>非常有建树，其影响之深远，可以说是透过盛唐，</p>
+          <p>直达现今，在诗歌发展史上尤其如此。</p>
+          <p> 　　这一时代为什么在短暂的时期取得那样突出的</p>
+          <p>文学艺术成就，我认为第一：汉代自董仲舒以后是</p>
+          <p>"罢黜百家，独尊儒术"的，但是曹操却提"通脱</p>
+          <p>"，不拘细节，这有点思想解放的意思。第二，是</p>
+          <p>对文学的重视程度的问题。第三，批评风气的形成，</p>
+          <p>是又一个根本性的原因。佛学的传入还极大的增加</p>
+          <p>了中国文化的体系化过程。 </p>
+        </div>
+        <div class="tu1">
+          <img src="img/rensheng.png">
+        </div>
+        <div style="clear:both"></div>
+      </div>
+
+      <div class="xiatu">
+        <img src="img/jieshao_1_.png"><a href="mulu.html?lm=13&pageNumber=1">浪漫诗词</a>
+        <img src="img/jieshao_2_.png"><a href="mulu.html?lm=12&pageNumber=1">诗歌鉴赏</a>
+        <img src="img/jieshao_3_.png"><a href="mulu.html?lm=161&pageNumber=1">诗词比赛</a>
+        <img src="img/jieshao_4_.png"><a href="mulu.html?lm=162&pageNumber=1">诗词研讨</a>
+      </div>
+
+      <div class="xia2_title">中国风·每日好诗</div>
+      <div class="day_t">
+        <div class="tu2">
+          <img src="img/gejin.png">
+        </div>
+        <span><a href="neirong.html?id=7" style="color:#222">牛的眼珠子</a></span>
+        <div>
+          <ul>
+            <p>关于容器，一直有两种版本。一种叫海再大也只是个器件在传说里，有</p>
+            <p>人还想把它舀干但还有另外装着水的，可以再气量上把大海压回去。那</p>
+            <p>便是牛的两颗眸子。水汪汪的在里头膨胀着让我们不知拿它如何是好。</p>
+            <p>初看是一对水球，再细究会发现有些液......</p>
+            <a href="neirong.html?id=7">【征文 2021-06-15】</a>
+          </ul>
+        </div>
+        <span><a href="neirong.html?id=8" style="color:#222">镇北堡</a></span>
+        <div>
+          <ul>
+            <p>我们在什么时候，来过这里原始的古朴的粗犷的荒凉的城堡这明清的</p>
+            <p>版图烽烟滚滚的边塞我们在千年之后的晨旭中走向月亮门，盘丝洞，柴</p>
+            <p>草店酿酒作坊，铁匠营我们走在那么多年轻的苍老的陌生的面孔一闪而</p>
+            <p>过的老街巷我们在人湖中丢失了什么我......</p>
+            <a href="neirong.html?id=8">【征文 2021-06-18】</a>
+          </ul>
+        </div>
+        <span><a href="neirong.html?id=9" style="color:#222">夜风吹</a></span>
+        <div>
+          <ul>
+            <p>风在博罗科努山顶长跑，黑夜留下一地沉默的雪。阳光照亮草地凝固的</p>
+            <p>露珠，抚慰被夜风惊扰的小草。站在草地里的人群，眼里一片雪花，这</p>
+            <p>是深夜风留下的颜色。山坡地、冷杉林染上夜风的白，刚长出的绿草熬</p>
+            <p>过一夜艰难，从羊的嘴里听到阳光挨个...</p>
+            <a href="neirong.html?id=9">【征文 2021-06-18】</a>
+          </ul>
+        </div>　　
+        <div style="clear:both"></div>
+        <div class="main_you">
+          <img src="img/zhiye.png">
+          <div style="clear:both"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <div class="footer_top">
+    <img src="img/logo.png">
+  </div>
+  <div class="wenzi_shang">
+    <ul class="banQuan_shang">
+      <li><a href="#">版权声明</a></li>
+      <li><a href="#">收藏本站</a></li>
+      <li><a href="#">加入我们</a></li>
+      <li><a href="#">了解更多</a></li>
+      <li><a href="#">联系我们</a></li>
+      <li><a href="#">在线留言</a></li>
+    </ul>
+  </div>
+  <div class="wenzi_xia">
+    <ul class="banQuan_xia">
+      <li><a href="#">COPYRIGHT © 2021</a></li>
+      <li><a href="#">川ICP备06141127号-1</a></li>
+      <li><a href="#">官方微博：中国诗词之旅</a></li>
+      <li><a href="#">联系电话：400-836-2578</a></li>
+    </ul>
+  </div>
+</div>
+
+<script>
+
+var hd = 0;
+var hdTimer;
+
+function huanDeng() {
+  var ul = document.getElementById('hdHuagui');
+  ul.style.transition = 'left 0.6s ease';
+  ul.style.left = (-1990 * hd) + 'px';
+  hd++;
+  if (hd >= 6) hd = 0;
+  hdTimer = window.setTimeout(huanDeng, 2000);
+}
+
+var firstImg = document.getElementById('hdImg1');
+function setHuandengHeight() {
+
+  var h = firstImg.naturalHeight || 855;
+  document.getElementById('huandengBox').style.height = h + 'px';
+  huanDeng();
+}
+if (firstImg.complete && firstImg.naturalHeight) {
+  setHuandengHeight();
+} else {
+  firstImg.addEventListener('load', setHuandengHeight);
+}
+
+var erJiItems = document.querySelectorAll('.erJi');
+for (var i = 0; i < erJiItems.length; i++) {
+  erJiItems[i].addEventListener('mouseover', function() {
+    var ul = this.querySelector('ul'); if (ul) ul.style.display = 'block';
+  });
+  erJiItems[i].addEventListener('mouseout', function() {
+    var ul = this.querySelector('ul'); if (ul) ul.style.display = 'none';
+  });
+}
+</script>
+</body>
+</html>
